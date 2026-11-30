@@ -133,5 +133,5 @@ Every paper carries an Importance score for a reader working through LLM inferen
 
 ## Stats
 
-- 40,293 papers across 21 topics as of 2026-11-29
+- 40,410 papers across 21 topics as of 2026-11-29
 - 8,425 PDFs in papers/
