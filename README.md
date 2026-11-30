@@ -114,8 +114,8 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
   - [Tool use & function calling](topics/harnesses.md#tool-use--function-calling) (44 papers)
   - [Coding agents](topics/harnesses.md#coding-agents) (191 papers)
   - [Web, GUI & embodied agents](topics/harnesses.md#web-gui--embodied-agents) (392 papers)
-- [Recursive Self-Improvement](topics/recursive-self-improvement.md) — agents that recursively improve themselves, their harness, or their own weights; RSI benchmarks and methods, self-evolving agents and skills, model–harness co-evolution (308 papers)
-  - [Recursive self-improvement](topics/recursive-self-improvement.md#recursive-self-improvement-1) (161 papers)
+- [Recursive Self-Improvement](topics/recursive-self-improvement.md) — agents that recursively improve themselves, their harness, or their own weights; RSI benchmarks and methods, self-evolving agents and skills, model–harness co-evolution (309 papers)
+  - [Recursive self-improvement](topics/recursive-self-improvement.md#recursive-self-improvement-1) (162 papers)
   - [Self-evolving agents & skills](topics/recursive-self-improvement.md#self-evolving-agents--skills) (147 papers)
 - [Llm Memory Systems](topics/llm-memory-systems.md) — (1 papers)
 - [Agent Serving](topics/agent-serving.md) — (1 papers)
@@ -137,5 +137,5 @@ Every paper carries an Importance score for a reader working through LLM inferen
 
 ## Stats
 
-- 42,559 papers across 21 topics as of 2026-11-29
-- 8,425 PDFs in papers/
+- 42,580 papers across 24 topics as of 2026-11-30
+- 8,445 PDFs in papers/
