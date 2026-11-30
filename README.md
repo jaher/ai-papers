@@ -4,15 +4,15 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
 
 ## Topics
 
-- [Speculative Decoding](topics/speculative-decoding.md) — draft-and-verify decoding, drafter designs (198 papers)
-- [KV-Cache Compression](topics/kv-cache-compression.md) — unified/token-type-aware schemes, low-rank compression, bit-rank allocation (183 papers)
-- [KV-Cache Eviction & Management](topics/kv-cache-eviction.md) — eviction scoring, adaptive budgets, capacity planning (80 papers)
-- [Quantization](topics/quantization.md) — weight/activation/state quantization for inference (775 papers)
-- [Long-Context Memory Compression](topics/long-context-memory-compression.md) — compressing long contexts into memory embeddings (58 papers)
-- [Distributed Inference](topics/distributed-inference.md) — disaggregated serving, phase splitting, model parallelism, AI-HPC cluster design (144 papers)
+- [Speculative Decoding](topics/speculative-decoding.md) — draft-and-verify decoding, drafter designs (201 papers)
+- [KV-Cache Compression](topics/kv-cache-compression.md) — unified/token-type-aware schemes, low-rank compression, bit-rank allocation (185 papers)
+- [KV-Cache Eviction & Management](topics/kv-cache-eviction.md) — eviction scoring, adaptive budgets, capacity planning (81 papers)
+- [Quantization](topics/quantization.md) — weight/activation/state quantization for inference (777 papers)
+- [Long-Context Memory Compression](topics/long-context-memory-compression.md) — compressing long contexts into memory embeddings (60 papers)
+- [Distributed Inference](topics/distributed-inference.md) — disaggregated serving, phase splitting, model parallelism, AI-HPC cluster design (146 papers)
 - [Serving Engines](topics/serving-engines.md) — vLLM, SGLang, PagedAttention, schedulers (221 papers)
 - [Attention Kernels](topics/attention-kernels.md) — FlashAttention, FlashInfer, IO-aware attention (99 papers)
-- [GPU Kernels & Performance Engineering](topics/gpu-kernels.md) — roofline model, GEMM/scan kernel classics, Triton, LLM kernel-generation benchmarks (103 papers)
+- [GPU Kernels & Performance Engineering](topics/gpu-kernels.md) — roofline model, GEMM/scan kernel classics, Triton, LLM kernel-generation benchmarks (105 papers)
 - [Recurrent & Looped Architectures](topics/recurrent-architectures.md) — looped/recurrent transformers, latent reasoning, adaptive depth (297 papers)
 - [Model & Technical Reports](topics/model-reports.md) — model reports with inference-relevant findings (MLA lineage, sparse attention, MoE, open-weight families) (169 papers)
 - [Foundational & Frequently-Cited Works](topics/foundational.md) — transformer architecture, pretraining/scaling, efficient-attention lineage, surveys (23,624 papers)
@@ -25,7 +25,7 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
   - [Editing & merging in weight space](topics/weight-space-programming.md#editing--merging-in-weight-space) (8 papers)
 - [Structured & Constrained Decoding](topics/structured-decoding.md) — guided/constrained generation, FSM logit masking (44 papers)
 - [Tokenizers](topics/tokenizers.md) — tokenizer design and its impact on inference (244 papers)
-- [Model Compression](topics/model-compression.md) — pruning, sparsity, distillation (1,784 papers)
+- [Model Compression](topics/model-compression.md) — pruning, sparsity, distillation (1,786 papers)
 - [Pre-Training](topics/pre-training.md) — scaling laws, compute-optimal training, large training runs (3,872 papers)
   - [Scaling laws & compute-optimal training](topics/pre-training.md#scaling-laws--compute-optimal-training) (136 papers)
   - [Pretraining data: curation, mixtures & quality](topics/pre-training.md#pretraining-data-curation-mixtures--quality) (876 papers)
@@ -117,6 +117,10 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
 - [Recursive Self-Improvement](topics/recursive-self-improvement.md) — agents that recursively improve themselves, their harness, or their own weights; RSI benchmarks and methods, self-evolving agents and skills, model–harness co-evolution (308 papers)
   - [Recursive self-improvement](topics/recursive-self-improvement.md#recursive-self-improvement-1) (161 papers)
   - [Self-evolving agents & skills](topics/recursive-self-improvement.md#self-evolving-agents--skills) (147 papers)
+- [Llm Memory Systems](topics/llm-memory-systems.md) — (1 papers)
+- [Agent Serving](topics/agent-serving.md) — (1 papers)
+- [Serving Performance Modeling](topics/serving-performance-modeling.md) — (2 papers)
+
 ## Adding papers
 
 Each paper goes in `papers/` (kebab-case filename with arXiv ID) and gets a row in its primary topic's table (under the matching subsection heading, where the topic has subsections) with an arXiv link, authors, date added, an Importance score (see below), and a one-line summary. Entries are not constrained to arXiv: a work published only as a technical blog post, report, or other primary source gets a row linking that source, with no PDF required. Insert the row in the table's reading order: by Importance first, then foundational-before-recent within the same tier.
