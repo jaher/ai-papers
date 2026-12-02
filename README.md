@@ -70,7 +70,7 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
   - [RL for agents, tools & retrieval](topics/post-training.md#rl-for-agents-tools--retrieval) (1,294 papers)
   - [Evaluation & benchmarks](topics/post-training.md#evaluation--benchmarks) (608 papers)
   - [Multimodal models](topics/post-training.md#multimodal-models) (63 papers)
-- [Harnesses](topics/harnesses.md) — agent harnesses and orchestration runtimes, tool-use loops, decision/context reuse, harness self-improvement, token/cost efficiency of agent scaffolding (7,926 papers)
+- [Harnesses](topics/harnesses.md) — agent harnesses and orchestration runtimes, tool-use loops, decision/context reuse, harness self-improvement, token/cost efficiency of agent scaffolding (7,927 papers)
   - [Surveys & overviews](topics/harnesses.md#surveys--overviews) (266 papers)
   - [Software engineering & coding benchmarks](topics/harnesses.md#software-engineering--coding-benchmarks) (91 papers)
   - [Web, GUI & mobile benchmarks](topics/harnesses.md#web-gui--mobile-benchmarks) (82 papers)
@@ -83,7 +83,7 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
   - [Other benchmarks & environments](topics/harnesses.md#other-benchmarks--environments) (21 papers)
   - [Multi-agent systems & orchestration](topics/harnesses.md#multi-agent-systems--orchestration) (287 papers)
   - [Frameworks & platforms](topics/harnesses.md#frameworks--platforms) (223 papers)
-  - [Prompt & workflow optimization](topics/harnesses.md#prompt--workflow-optimization) (57 papers)
+  - [Prompt & workflow optimization](topics/harnesses.md#prompt--workflow-optimization) (58 papers)
   - [Security, attacks & defenses](topics/harnesses.md#security-attacks--defenses) (153 papers)
   - [Tools, MCP & protocols](topics/harnesses.md#tools-mcp--protocols) (25 papers)
   - [Data, research & science agents](topics/harnesses.md#data-research--science-agents) (45 papers)
@@ -138,5 +138,5 @@ Every paper carries an Importance score for a reader working through LLM inferen
 
 ## Stats
 
-- 66,678 papers across 24 topics as of 2026-12-02
+- 66,679 papers across 24 topics as of 2026-12-02
 - 8,468 PDFs in papers/
