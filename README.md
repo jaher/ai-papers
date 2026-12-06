@@ -15,7 +15,7 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
 - [GPU Kernels & Performance Engineering](topics/gpu-kernels.md) — roofline model, GEMM/scan kernel classics, Triton, LLM kernel-generation benchmarks (136 papers)
 - [Recurrent & Looped Architectures](topics/recurrent-architectures.md) — looped/recurrent transformers, latent reasoning, adaptive depth (477 papers)
 - [Model & Technical Reports](topics/model-reports.md) — model reports with inference-relevant findings (MLA lineage, sparse attention, MoE, open-weight families) (182 papers)
-- [Foundational & Frequently-Cited Works](topics/foundational.md) — transformer architecture, pretraining/scaling, efficient-attention lineage, surveys (55,435 papers)
+- [Foundational & Frequently-Cited Works](topics/foundational.md) — transformer architecture, pretraining/scaling, efficient-attention lineage, surveys (55,451 papers)
 - [LoRA & Adapters](topics/lora.md) — LoRA serving, multi-tenant adapter kernels, adapter formats (182 papers)
 - [Weight-Space Programming](topics/weight-space-programming.md) — LLMs that read and write neural network weights: weight-space learning, parameter generation, and model editing and merging in weight space (67 papers)
   - [Weight-space programming](topics/weight-space-programming.md#weight-space-programming-1) (12 papers)
@@ -70,7 +70,7 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
   - [RL for agents, tools & retrieval](topics/post-training.md#rl-for-agents-tools--retrieval) (1,564 papers)
   - [Evaluation & benchmarks](topics/post-training.md#evaluation--benchmarks) (750 papers)
   - [Multimodal models](topics/post-training.md#multimodal-models) (82 papers)
-- [Harnesses](topics/harnesses.md) — agent harnesses and orchestration runtimes, tool-use loops, decision/context reuse, harness self-improvement, token/cost efficiency of agent scaffolding (10638 papers)
+- [Harnesses](topics/harnesses.md) — agent harnesses and orchestration runtimes, tool-use loops, decision/context reuse, harness self-improvement, token/cost efficiency of agent scaffolding (10641 papers)
   - [Surveys & overviews](topics/harnesses.md#surveys--overviews) (331 papers)
   - [Software engineering & coding benchmarks](topics/harnesses.md#software-engineering--coding-benchmarks) (103 papers)
   - [Web, GUI & mobile benchmarks](topics/harnesses.md#web-gui--mobile-benchmarks) (104 papers)
@@ -88,7 +88,7 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
   - [Tools, MCP & protocols](topics/harnesses.md#tools-mcp--protocols) (39 papers)
   - [Data, research & science agents](topics/harnesses.md#data-research--science-agents) (48 papers)
   - [AGI, theory & foundations](topics/harnesses.md#agi-theory--foundations) (90 papers)
-  - [General agents & agent systems](topics/harnesses.md#general-agents--agent-systems) (2,575 papers)
+  - [General agents & agent systems](topics/harnesses.md#general-agents--agent-systems) (2,577 papers)
   - [Emergent communication & language learning](topics/harnesses.md#emergent-communication--language-learning) (23 papers)
   - [Serving & production agents](topics/harnesses.md#serving--production-agents) (41 papers)
   - [Other frameworks & orchestration](topics/harnesses.md#other-frameworks--orchestration) (22 papers)
@@ -98,7 +98,7 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
   - [Reasoning agents](topics/harnesses.md#reasoning-agents) (1,094 papers)
   - [Skills, continual & lifelong learning](topics/harnesses.md#skills-continual--lifelong-learning) (68 papers)
   - [Scientific discovery & research agents](topics/harnesses.md#scientific-discovery--research-agents) (46 papers)
-  - [Harness design & optimization](topics/harnesses.md#harness-design--optimization) (44 papers)
+  - [Harness design & optimization](topics/harnesses.md#harness-design--optimization) (45 papers)
   - [Agent memory & context](topics/harnesses.md#agent-memory--context) (238 papers)
   - [Other planning & reasoning papers](topics/harnesses.md#other-planning--reasoning-papers) (69 papers)
   - [Long-term & episodic memory](topics/harnesses.md#long-term--episodic-memory) (60 papers)
@@ -138,5 +138,5 @@ Every paper carries an Importance score for a reader working through LLM inferen
 
 ## Stats
 
-- 91,797 papers across 25 topics as of 2026-12-06
+- 91,816 papers across 25 topics as of 2026-12-06
 - 8,537 PDFs in papers/
