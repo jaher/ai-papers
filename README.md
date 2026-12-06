@@ -26,7 +26,7 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
 - [Structured & Constrained Decoding](topics/structured-decoding.md) — guided/constrained generation, FSM logit masking (98 papers)
 - [Tokenizers](topics/tokenizers.md) — tokenizer design and its impact on inference (497 papers)
 - [Model Compression](topics/model-compression.md) — pruning, sparsity, distillation (3733 papers)
-- [Pre-Training](topics/pre-training.md) — scaling laws, compute-optimal training, large training runs (8397 papers)
+- [Pre-Training](topics/pre-training.md) — scaling laws, compute-optimal training, large training runs (8398 papers)
   - [Scaling laws & compute-optimal training](topics/pre-training.md#scaling-laws--compute-optimal-training) (218 papers)
   - [Pretraining data: curation, mixtures & quality](topics/pre-training.md#pretraining-data-curation-mixtures--quality) (2,080 papers)
   - [Training at scale: distributed systems, parallelism & infrastructure](topics/pre-training.md#training-at-scale-distributed-systems-parallelism--infrastructure) (116 papers)
@@ -35,7 +35,7 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
   - [Multimodal & vision-language pretraining](topics/pre-training.md#multimodal--vision-language-pretraining) (274 papers)
   - [Domain & specialized pretraining](topics/pre-training.md#domain--specialized-pretraining) (235 papers)
   - [Understanding pretraining: generalization, memorization & in-context learning](topics/pre-training.md#understanding-pretraining-generalization-memorization--in-context-learning) (227 papers)
-  - [Architectures, objectives & long-context](topics/pre-training.md#architectures-objectives--long-context) (265 papers)
+  - [Architectures, objectives & long-context](topics/pre-training.md#architectures-objectives--long-context) (266 papers)
   - [Vision, 3D & perception](topics/pre-training.md#vision-3d--perception) (387 papers)
   - [Surveys, benchmarks & evaluation](topics/pre-training.md#surveys-benchmarks--evaluation) (2,882 papers)
   - [Safety, privacy & robustness](topics/pre-training.md#safety-privacy--robustness) (525 papers)
@@ -138,5 +138,5 @@ Every paper carries an Importance score for a reader working through LLM inferen
 
 ## Stats
 
-- 91,864 papers across 25 topics as of 2026-12-06
+- 91,865 papers across 25 topics as of 2026-12-06
 - 8,537 PDFs in papers/
