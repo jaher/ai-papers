@@ -4,7 +4,7 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
 
 ## Topics
 
-- [Speculative Decoding](topics/speculative-decoding.md) — draft-and-verify decoding, drafter designs (265 papers)
+- [Speculative Decoding](topics/speculative-decoding.md) — draft-and-verify decoding, drafter designs (266 papers)
 - [KV-Cache Compression](topics/kv-cache-compression.md) — unified/token-type-aware schemes, low-rank compression, bit-rank allocation (260 papers)
 - [KV-Cache Eviction & Management](topics/kv-cache-eviction.md) — eviction scoring, adaptive budgets, capacity planning (114 papers)
 - [Quantization](topics/quantization.md) — weight/activation/state quantization for inference (1251 papers)
@@ -15,7 +15,7 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
 - [GPU Kernels & Performance Engineering](topics/gpu-kernels.md) — roofline model, GEMM/scan kernel classics, Triton, LLM kernel-generation benchmarks (136 papers)
 - [Recurrent & Looped Architectures](topics/recurrent-architectures.md) — looped/recurrent transformers, latent reasoning, adaptive depth (477 papers)
 - [Model & Technical Reports](topics/model-reports.md) — model reports with inference-relevant findings (MLA lineage, sparse attention, MoE, open-weight families) (182 papers)
-- [Foundational & Frequently-Cited Works](topics/foundational.md) — transformer architecture, pretraining/scaling, efficient-attention lineage, surveys (55,163 papers)
+- [Foundational & Frequently-Cited Works](topics/foundational.md) — transformer architecture, pretraining/scaling, efficient-attention lineage, surveys (55,167 papers)
 - [LoRA & Adapters](topics/lora.md) — LoRA serving, multi-tenant adapter kernels, adapter formats (180 papers)
 - [Weight-Space Programming](topics/weight-space-programming.md) — LLMs that read and write neural network weights: weight-space learning, parameter generation, and model editing and merging in weight space (67 papers)
   - [Weight-space programming](topics/weight-space-programming.md#weight-space-programming-1) (12 papers)
@@ -40,7 +40,7 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
   - [Surveys, benchmarks & evaluation](topics/pre-training.md#surveys-benchmarks--evaluation) (2,867 papers)
   - [Safety, privacy & robustness](topics/pre-training.md#safety-privacy--robustness) (521 papers)
   - [Other pre-training papers](topics/pre-training.md#other-pre-training-papers) (754 papers)
-- [Post-Training](topics/post-training.md) — instruction tuning, RLHF/RLAIF, preference optimization, RL methods (8949 papers)
+- [Post-Training](topics/post-training.md) — instruction tuning, RLHF/RLAIF, preference optimization, RL methods (8951 papers)
   - [Surveys & overviews](topics/post-training.md#surveys--overviews) (252 papers)
   - [Policy gradients & actor-critic](topics/post-training.md#policy-gradients--actor-critic) (286 papers)
   - [Value-based methods & Q-learning](topics/post-training.md#value-based-methods--q-learning) (182 papers)
@@ -57,20 +57,20 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
   - [Other RL foundations](topics/post-training.md#other-rl-foundations) (276 papers)
   - [RLHF, alignment & steering](topics/post-training.md#rlhf-alignment--steering) (614 papers)
   - [Preference optimization](topics/post-training.md#preference-optimization) (364 papers)
-  - [Test-time compute & scaling](topics/post-training.md#test-time-compute--scaling) (607 papers)
+  - [Test-time compute & scaling](topics/post-training.md#test-time-compute--scaling) (608 papers)
   - [RL algorithms for reasoning](topics/post-training.md#rl-algorithms-for-reasoning) (431 papers)
   - [Chain-of-thought & long-CoT reasoning](topics/post-training.md#chain-of-thought--long-cot-reasoning) (142 papers)
   - [Math & code reasoning](topics/post-training.md#math--code-reasoning) (51 papers)
   - [Multimodal reasoning](topics/post-training.md#multimodal-reasoning) (40 papers)
   - [Curriculum & data-efficient RL](topics/post-training.md#curriculum--data-efficient-rl) (155 papers)
   - [Evaluation, reproducibility & analysis of reasoning](topics/post-training.md#evaluation-reproducibility--analysis-of-reasoning) (74 papers)
-  - [Other reasoning & test-time papers](topics/post-training.md#other-reasoning--test-time-papers) (362 papers)
+  - [Other reasoning & test-time papers](topics/post-training.md#other-reasoning--test-time-papers) (363 papers)
   - [Reward models & verifiers](topics/post-training.md#reward-models--verifiers) (816 papers)
   - [Instruction tuning, SFT & distillation](topics/post-training.md#instruction-tuning-sft--distillation) (295 papers)
   - [RL for agents, tools & retrieval](topics/post-training.md#rl-for-agents-tools--retrieval) (1,558 papers)
   - [Evaluation & benchmarks](topics/post-training.md#evaluation--benchmarks) (749 papers)
   - [Multimodal models](topics/post-training.md#multimodal-models) (82 papers)
-- [Harnesses](topics/harnesses.md) — agent harnesses and orchestration runtimes, tool-use loops, decision/context reuse, harness self-improvement, token/cost efficiency of agent scaffolding (10525 papers)
+- [Harnesses](topics/harnesses.md) — agent harnesses and orchestration runtimes, tool-use loops, decision/context reuse, harness self-improvement, token/cost efficiency of agent scaffolding (10527 papers)
   - [Surveys & overviews](topics/harnesses.md#surveys--overviews) (331 papers)
   - [Software engineering & coding benchmarks](topics/harnesses.md#software-engineering--coding-benchmarks) (102 papers)
   - [Web, GUI & mobile benchmarks](topics/harnesses.md#web-gui--mobile-benchmarks) (104 papers)
@@ -82,13 +82,13 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
   - [Evaluation methods & analysis](topics/harnesses.md#evaluation-methods--analysis) (362 papers)
   - [Other benchmarks & environments](topics/harnesses.md#other-benchmarks--environments) (21 papers)
   - [Multi-agent systems & orchestration](topics/harnesses.md#multi-agent-systems--orchestration) (384 papers)
-  - [Frameworks & platforms](topics/harnesses.md#frameworks--platforms) (317 papers)
+  - [Frameworks & platforms](topics/harnesses.md#frameworks--platforms) (318 papers)
   - [Prompt & workflow optimization](topics/harnesses.md#prompt--workflow-optimization) (60 papers)
   - [Security, attacks & defenses](topics/harnesses.md#security-attacks--defenses) (193 papers)
   - [Tools, MCP & protocols](topics/harnesses.md#tools-mcp--protocols) (37 papers)
   - [Data, research & science agents](topics/harnesses.md#data-research--science-agents) (48 papers)
   - [AGI, theory & foundations](topics/harnesses.md#agi-theory--foundations) (89 papers)
-  - [General agents & agent systems](topics/harnesses.md#general-agents--agent-systems) (2,542 papers)
+  - [General agents & agent systems](topics/harnesses.md#general-agents--agent-systems) (2,543 papers)
   - [Emergent communication & language learning](topics/harnesses.md#emergent-communication--language-learning) (23 papers)
   - [Serving & production agents](topics/harnesses.md#serving--production-agents) (39 papers)
   - [Other frameworks & orchestration](topics/harnesses.md#other-frameworks--orchestration) (22 papers)
@@ -114,7 +114,7 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
   - [Tool use & function calling](topics/harnesses.md#tool-use--function-calling) (84 papers)
   - [Coding agents](topics/harnesses.md#coding-agents) (243 papers)
   - [Web, GUI & embodied agents](topics/harnesses.md#web-gui--embodied-agents) (794 papers)
-- [Recursive Self-Improvement](topics/recursive-self-improvement.md) — agents that recursively improve themselves, their harness, or their own weights; RSI benchmarks and methods, self-evolving agents and skills, model–harness co-evolution (402 papers)
+- [Recursive Self-Improvement](topics/recursive-self-improvement.md) — agents that recursively improve themselves, their harness, or their own weights; RSI benchmarks and methods, self-evolving agents and skills, model–harness co-evolution (403 papers)
   - [Recursive self-improvement](topics/recursive-self-improvement.md#recursive-self-improvement-1) (221 papers)
   - [Self-evolving agents & skills](topics/recursive-self-improvement.md#self-evolving-agents--skills) (171 papers)
 - [Llm Memory Systems](topics/llm-memory-systems.md) — (3 papers)
@@ -138,5 +138,5 @@ Every paper carries an Importance score for a reader working through LLM inferen
 
 ## Stats
 
-- 91,308 papers across 25 topics as of 2026-12-06
+- 91,318 papers across 25 topics as of 2026-12-06
 - 8,537 PDFs in papers/
