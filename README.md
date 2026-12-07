@@ -15,7 +15,7 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
 - [GPU Kernels & Performance Engineering](topics/gpu-kernels.md) — roofline model, GEMM/scan kernel classics, Triton, LLM kernel-generation benchmarks (139 papers)
 - [Recurrent & Looped Architectures](topics/recurrent-architectures.md) — looped/recurrent transformers, latent reasoning, adaptive depth (478 papers)
 - [Model & Technical Reports](topics/model-reports.md) — model reports with inference-relevant findings (MLA lineage, sparse attention, MoE, open-weight families) (182 papers)
-- [Foundational & Frequently-Cited Works](topics/foundational.md) — transformer architecture, pretraining/scaling, efficient-attention lineage, surveys (55,991 papers)
+- [Foundational & Frequently-Cited Works](topics/foundational.md) — transformer architecture, pretraining/scaling, efficient-attention lineage, surveys (55,992 papers)
 - [LoRA & Adapters](topics/lora.md) — LoRA serving, multi-tenant adapter kernels, adapter formats (183 papers)
 - [Weight-Space Programming](topics/weight-space-programming.md) — LLMs that read and write neural network weights: weight-space learning, parameter generation, and model editing and merging in weight space (67 papers)
   - [Weight-space programming](topics/weight-space-programming.md#weight-space-programming-1) (12 papers)
@@ -70,19 +70,19 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
   - [RL for agents, tools & retrieval](topics/post-training.md#rl-for-agents-tools--retrieval) (1,570 papers)
   - [Evaluation & benchmarks](topics/post-training.md#evaluation--benchmarks) (756 papers)
   - [Multimodal models](topics/post-training.md#multimodal-models) (82 papers)
-- [Harnesses](topics/harnesses.md) — agent harnesses and orchestration runtimes, tool-use loops, decision/context reuse, harness self-improvement, token/cost efficiency of agent scaffolding (10,715 papers)
-  - [Surveys & overviews](topics/harnesses.md#surveys--overviews) (334 papers)
+- [Harnesses](topics/harnesses.md) — agent harnesses and orchestration runtimes, tool-use loops, decision/context reuse, harness self-improvement, token/cost efficiency of agent scaffolding (10,724 papers)
+  - [Surveys & overviews](topics/harnesses.md#surveys--overviews) (335 papers)
   - [Software engineering & coding benchmarks](topics/harnesses.md#software-engineering--coding-benchmarks) (103 papers)
   - [Web, GUI & mobile benchmarks](topics/harnesses.md#web-gui--mobile-benchmarks) (104 papers)
   - [Multi-agent benchmarks](topics/harnesses.md#multi-agent-benchmarks) (45 papers)
-  - [Safety, security & trust benchmarks](topics/harnesses.md#safety-security--trust-benchmarks) (55 papers)
+  - [Safety, security & trust benchmarks](topics/harnesses.md#safety-security--trust-benchmarks) (56 papers)
   - [Scientific & research benchmarks](topics/harnesses.md#scientific--research-benchmarks) (75 papers)
   - [Long-horizon & memory benchmarks](topics/harnesses.md#long-horizon--memory-benchmarks) (63 papers)
-  - [General agent benchmarks](topics/harnesses.md#general-agent-benchmarks) (785 papers)
-  - [Evaluation methods & analysis](topics/harnesses.md#evaluation-methods--analysis) (373 papers)
+  - [General agent benchmarks](topics/harnesses.md#general-agent-benchmarks) (787 papers)
+  - [Evaluation methods & analysis](topics/harnesses.md#evaluation-methods--analysis) (375 papers)
   - [Other benchmarks & environments](topics/harnesses.md#other-benchmarks--environments) (21 papers)
   - [Multi-agent systems & orchestration](topics/harnesses.md#multi-agent-systems--orchestration) (386 papers)
-  - [Frameworks & platforms](topics/harnesses.md#frameworks--platforms) (334 papers)
+  - [Frameworks & platforms](topics/harnesses.md#frameworks--platforms) (335 papers)
   - [Prompt & workflow optimization](topics/harnesses.md#prompt--workflow-optimization) (60 papers)
   - [Security, attacks & defenses](topics/harnesses.md#security-attacks--defenses) (206 papers)
   - [Tools, MCP & protocols](topics/harnesses.md#tools-mcp--protocols) (40 papers)
@@ -94,7 +94,7 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
   - [Other frameworks & orchestration](topics/harnesses.md#other-frameworks--orchestration) (22 papers)
   - [Multi-agent reinforcement learning](topics/harnesses.md#multi-agent-reinforcement-learning) (322 papers)
   - [Reinforcement learning for agents](topics/harnesses.md#reinforcement-learning-for-agents) (512 papers)
-  - [Planning & search](topics/harnesses.md#planning--search) (610 papers)
+  - [Planning & search](topics/harnesses.md#planning--search) (612 papers)
   - [Reasoning agents](topics/harnesses.md#reasoning-agents) (1,108 papers)
   - [Skills, continual & lifelong learning](topics/harnesses.md#skills-continual--lifelong-learning) (68 papers)
   - [Scientific discovery & research agents](topics/harnesses.md#scientific-discovery--research-agents) (46 papers)
@@ -138,5 +138,5 @@ Every paper carries an Importance score for a reader working through LLM inferen
 
 ## Stats
 
-- 91,918 papers across 25 topics as of 2026-12-06
+- 92,661 papers across 25 topics as of 2026-12-07
 - 8,537 PDFs in papers/
