@@ -4,16 +4,16 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
 
 ## Topics
 
-- [Speculative Decoding](topics/speculative-decoding.md) — draft-and-verify decoding, drafter designs (279 papers)
-- [KV-Cache Compression](topics/kv-cache-compression.md) — unified/token-type-aware schemes, low-rank compression, bit-rank allocation (271 papers)
+- [Speculative Decoding](topics/speculative-decoding.md) — draft-and-verify decoding, drafter designs (280 papers)
+- [KV-Cache Compression](topics/kv-cache-compression.md) — unified/token-type-aware schemes, low-rank compression, bit-rank allocation (273 papers)
 - [KV-Cache Eviction & Management](topics/kv-cache-eviction.md) — eviction scoring, adaptive budgets, capacity planning (116 papers)
-- [Quantization](topics/quantization.md) — weight/activation/state quantization for inference (1,295 papers)
+- [Quantization](topics/quantization.md) — weight/activation/state quantization for inference (1,296 papers)
 - [Long-Context Memory Compression](topics/long-context-memory-compression.md) — compressing long contexts into memory embeddings (84 papers)
-- [Distributed Inference](topics/distributed-inference.md) — disaggregated serving, phase splitting, model parallelism, AI-HPC cluster design (178 papers)
-- [Serving Engines](topics/serving-engines.md) — vLLM, SGLang, PagedAttention, schedulers (315 papers)
+- [Distributed Inference](topics/distributed-inference.md) — disaggregated serving, phase splitting, model parallelism, AI-HPC cluster design (183 papers)
+- [Serving Engines](topics/serving-engines.md) — vLLM, SGLang, PagedAttention, schedulers (319 papers)
 - [Attention Kernels](topics/attention-kernels.md) — FlashAttention, FlashInfer, IO-aware attention (121 papers)
 - [GPU Kernels & Performance Engineering](topics/gpu-kernels.md) — roofline model, GEMM/scan kernel classics, Triton, LLM kernel-generation benchmarks (142 papers)
-- [Recurrent & Looped Architectures](topics/recurrent-architectures.md) — looped/recurrent transformers, latent reasoning, adaptive depth (490 papers)
+- [Recurrent & Looped Architectures](topics/recurrent-architectures.md) — looped/recurrent transformers, latent reasoning, adaptive depth (491 papers)
 - [Model & Technical Reports](topics/model-reports.md) — model reports with inference-relevant findings (MLA lineage, sparse attention, MoE, open-weight families) (184 papers)
 - [Foundational & Frequently-Cited Works](topics/foundational.md) — transformer architecture, pretraining/scaling, efficient-attention lineage, surveys (60,528 papers)
 - [LoRA & Adapters](topics/lora.md) — LoRA serving, multi-tenant adapter kernels, adapter formats (187 papers)
@@ -77,7 +77,7 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
   - [Other surveys, benchmarks & evaluation](topics/pre-training.md#other-surveys-benchmarks--evaluation) (144 papers)
   - [Safety, privacy & robustness](topics/pre-training.md#safety-privacy--robustness) (559 papers)
   - [Other pre-training papers](topics/pre-training.md#other-pre-training-papers) (805 papers)
-- [Post-Training](topics/post-training.md) — instruction tuning, RLHF/RLAIF, preference optimization, RL methods (9,574 papers)
+- [Post-Training](topics/post-training.md) — instruction tuning, RLHF/RLAIF, preference optimization, RL methods (9,575 papers)
   - [Surveys & overviews](topics/post-training.md#surveys--overviews) (265 papers)
   - [Policy gradients & actor-critic](topics/post-training.md#policy-gradients--actor-critic) (297 papers)
   - [Value-based methods & Q-learning](topics/post-training.md#value-based-methods--q-learning) (200 papers)
@@ -91,7 +91,7 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
   - [RL for LLMs & language models](topics/post-training.md#rl-for-llms--language-models) (36 papers)
   - [Evolutionary & population methods](topics/post-training.md#evolutionary--population-methods) (8 papers)
   - [Hierarchical, continual & architecture methods](topics/post-training.md#hierarchical-continual--architecture-methods) (50 papers)
-  - [Other RL foundations](topics/post-training.md#other-rl-foundations) (302 papers)
+  - [Other RL foundations](topics/post-training.md#other-rl-foundations) (303 papers)
   - [RLHF, alignment & steering](topics/post-training.md#rlhf-alignment--steering) (649 papers)
   - [Preference optimization](topics/post-training.md#preference-optimization) (382 papers)
   - [Test-time compute & scaling](topics/post-training.md#test-time-compute--scaling) (690 papers)
@@ -251,9 +251,9 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
   - [Recursive self-improvement](topics/recursive-self-improvement.md#recursive-self-improvement-1) (246 papers)
   - [Self-evolving agents & skills](topics/recursive-self-improvement.md#self-evolving-agents--skills) (171 papers)
 - [Llm Memory Systems](topics/llm-memory-systems.md) — (9 papers)
-- [Agent Serving](topics/agent-serving.md) — (14 papers)
+- [Agent Serving](topics/agent-serving.md) — (17 papers)
 - [Serving Performance Modeling](topics/serving-performance-modeling.md) — (8 papers)
-- [Offloading](topics/offloading.md) — (10 papers)
+- [Offloading](topics/offloading.md) — (13 papers)
 ## Adding papers
 
 Each paper goes in `papers/` (kebab-case filename with arXiv ID) and gets a row in its primary topic's table (under the matching subsection heading, where the topic has subsections) with an arXiv link, authors, date added, an Importance score (see below), and a one-line summary. Entries are not constrained to arXiv: a work published only as a technical blog post, report, or other primary source gets a row linking that source, with no PDF required. Insert the row in the table's reading order: by Importance first, then foundational-before-recent within the same tier.
