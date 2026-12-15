@@ -4,14 +4,14 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
 
 ## Topics
 
-- [Speculative Decoding](topics/speculative-decoding.md) — draft-and-verify decoding, drafter designs (290 papers)
-- [KV-Cache Compression](topics/kv-cache-compression.md) — unified/token-type-aware schemes, low-rank compression, bit-rank allocation (281 papers)
+- [Speculative Decoding](topics/speculative-decoding.md) — draft-and-verify decoding, drafter designs (293 papers)
+- [KV-Cache Compression](topics/kv-cache-compression.md) — unified/token-type-aware schemes, low-rank compression, bit-rank allocation (283 papers)
 - [KV-Cache Eviction & Management](topics/kv-cache-eviction.md) — eviction scoring, adaptive budgets, capacity planning (117 papers)
-- [Quantization](topics/quantization.md) — weight/activation/state quantization for inference (1,314 papers)
+- [Quantization](topics/quantization.md) — weight/activation/state quantization for inference (1,316 papers)
 - [Long-Context Memory Compression](topics/long-context-memory-compression.md) — compressing long contexts into memory embeddings (85 papers)
-- [Distributed Inference](topics/distributed-inference.md) — disaggregated serving, phase splitting, model parallelism, AI-HPC cluster design (187 papers)
-- [Serving Engines](topics/serving-engines.md) — vLLM, SGLang, PagedAttention, schedulers (357 papers)
-- [Attention Kernels](topics/attention-kernels.md) — FlashAttention, FlashInfer, IO-aware attention (125 papers)
+- [Distributed Inference](topics/distributed-inference.md) — disaggregated serving, phase splitting, model parallelism, AI-HPC cluster design (188 papers)
+- [Serving Engines](topics/serving-engines.md) — vLLM, SGLang, PagedAttention, schedulers (358 papers)
+- [Attention Kernels](topics/attention-kernels.md) — FlashAttention, FlashInfer, IO-aware attention (127 papers)
 - [GPU Kernels & Performance Engineering](topics/gpu-kernels.md) — roofline model, GEMM/scan kernel classics, Triton, LLM kernel-generation benchmarks (146 papers)
 - [Recurrent & Looped Architectures](topics/recurrent-architectures.md) — looped/recurrent transformers, latent reasoning, adaptive depth (498 papers)
 - [Model & Technical Reports](topics/model-reports.md) — model reports with inference-relevant findings (MLA lineage, sparse attention, MoE, open-weight families) (185 papers)
@@ -251,8 +251,8 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
   - [Recursive self-improvement](topics/recursive-self-improvement.md#recursive-self-improvement-1) (256 papers)
   - [Self-evolving agents & skills](topics/recursive-self-improvement.md#self-evolving-agents--skills) (178 papers)
 - [Llm Memory Systems](topics/llm-memory-systems.md) — (9 papers)
-- [Agent Serving](topics/agent-serving.md) — (18 papers)
-- [Serving Performance Modeling](topics/serving-performance-modeling.md) — (9 papers)
+- [Agent Serving](topics/agent-serving.md) — (20 papers)
+- [Serving Performance Modeling](topics/serving-performance-modeling.md) — (10 papers)
 - [Offloading](topics/offloading.md) — (13 papers)
 ## Adding papers
 
