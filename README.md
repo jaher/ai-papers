@@ -7,7 +7,7 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
 - [Speculative Decoding](topics/speculative-decoding.md) — draft-and-verify decoding, drafter designs (299 papers)
 - [KV-Cache Compression](topics/kv-cache-compression.md) — unified/token-type-aware schemes, low-rank compression, bit-rank allocation (293 papers)
 - [KV-Cache Eviction & Management](topics/kv-cache-eviction.md) — eviction scoring, adaptive budgets, capacity planning (124 papers)
-- [Quantization](topics/quantization.md) — weight/activation/state quantization for inference (1,346 papers)
+- [Quantization](topics/quantization.md) — weight/activation/state quantization for inference (1,355 papers)
 - [Long-Context Memory Compression](topics/long-context-memory-compression.md) — compressing long contexts into memory embeddings (86 papers)
 - [Distributed Inference](topics/distributed-inference.md) — disaggregated serving, phase splitting, model parallelism, AI-HPC cluster design (188 papers)
 - [Serving Engines](topics/serving-engines.md) — vLLM, SGLang, PagedAttention, schedulers (363 papers)
@@ -15,8 +15,8 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
 - [GPU Kernels & Performance Engineering](topics/gpu-kernels.md) — roofline model, GEMM/scan kernel classics, Triton, LLM kernel-generation benchmarks (148 papers)
 - [Recurrent & Looped Architectures](topics/recurrent-architectures.md) — looped/recurrent transformers, latent reasoning, adaptive depth (505 papers)
 - [Model & Technical Reports](topics/model-reports.md) — model reports with inference-relevant findings (MLA lineage, sparse attention, MoE, open-weight families) (185 papers)
-- [Foundational & Frequently-Cited Works](topics/foundational.md) — transformer architecture, pretraining/scaling, efficient-attention lineage, surveys (63,940 papers)
-- [LoRA & Adapters](topics/lora.md) — LoRA serving, multi-tenant adapter kernels, adapter formats (196 papers)
+- [Foundational & Frequently-Cited Works](topics/foundational.md) — transformer architecture, pretraining/scaling, efficient-attention lineage, surveys (64,286 papers)
+- [LoRA & Adapters](topics/lora.md) — LoRA serving, multi-tenant adapter kernels, adapter formats (197 papers)
 - [Weight-Space Programming](topics/weight-space-programming.md) — LLMs that read and write neural network weights: weight-space learning, parameter generation, and model editing and merging in weight space (67 papers)
   - [Weight-space programming](topics/weight-space-programming.md#weight-space-programming-1) (12 papers)
   - [Surveys & overviews](topics/weight-space-programming.md#surveys--overviews) (1 papers)
@@ -24,8 +24,8 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
   - [Generating weights](topics/weight-space-programming.md#generating-weights) (25 papers)
   - [Editing & merging in weight space](topics/weight-space-programming.md#editing--merging-in-weight-space) (8 papers)
 - [Structured & Constrained Decoding](topics/structured-decoding.md) — guided/constrained generation, FSM logit masking (112 papers)
-- [Tokenizers](topics/tokenizers.md) — tokenizer design and its impact on inference (595 papers)
-- [Model Compression](topics/model-compression.md) — pruning, sparsity, distillation (4,292 papers)
+- [Tokenizers](topics/tokenizers.md) — tokenizer design and its impact on inference (602 papers)
+- [Model Compression](topics/model-compression.md) — pruning, sparsity, distillation (4,299 papers)
 - [Pre-Training](topics/pre-training.md) — scaling laws, compute-optimal training, large training runs (9,418 papers)
   - [Scaling laws & compute-optimal training](topics/pre-training.md#scaling-laws--compute-optimal-training) (272 papers)
   - [Pretraining data: curation, mixtures & quality](topics/pre-training.md#pretraining-data-curation-mixtures--quality) (2,342 papers)
@@ -77,7 +77,7 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
   - [Other surveys, benchmarks & evaluation](topics/pre-training.md#other-surveys-benchmarks--evaluation) (144 papers)
   - [Safety, privacy & robustness](topics/pre-training.md#safety-privacy--robustness) (577 papers)
   - [Other pre-training papers](topics/pre-training.md#other-pre-training-papers) (838 papers)
-- [Post-Training](topics/post-training.md) — instruction tuning, RLHF/RLAIF, preference optimization, RL methods (10,052 papers)
+- [Post-Training](topics/post-training.md) — instruction tuning, RLHF/RLAIF, preference optimization, RL methods (10,053 papers)
   - [Surveys & overviews](topics/post-training.md#surveys--overviews) (269 papers)
   - [Policy gradients & actor-critic](topics/post-training.md#policy-gradients--actor-critic) (303 papers)
   - [Value-based methods & Q-learning](topics/post-training.md#value-based-methods--q-learning) (202 papers)
@@ -270,5 +270,5 @@ Every paper carries an Importance score for a reader working through LLM inferen
 
 ## Stats
 
-- 99,735 papers across 25 topics as of 2026-12-13
+- 105,615 papers across 25 topics as of 2026-12-17
 - 8,636 PDFs in papers/
