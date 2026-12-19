@@ -7,26 +7,26 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
 - [Speculative Decoding](topics/speculative-decoding.md) — draft-and-verify decoding, drafter designs (314 papers)
 - [KV-Cache Compression](topics/kv-cache-compression.md) — unified/token-type-aware schemes, low-rank compression, bit-rank allocation (298 papers)
 - [KV-Cache Eviction & Management](topics/kv-cache-eviction.md) — eviction scoring, adaptive budgets, capacity planning (124 papers)
-- [Quantization](topics/quantization.md) — weight/activation/state quantization for inference (1,395 papers)
+- [Quantization](topics/quantization.md) — weight/activation/state quantization for inference (1,397 papers)
 - [Long-Context Memory Compression](topics/long-context-memory-compression.md) — compressing long contexts into memory embeddings (89 papers)
 - [Distributed Inference](topics/distributed-inference.md) — disaggregated serving, phase splitting, model parallelism, AI-HPC cluster design (195 papers)
-- [Serving Engines](topics/serving-engines.md) — vLLM, SGLang, PagedAttention, schedulers (385 papers)
+- [Serving Engines](topics/serving-engines.md) — vLLM, SGLang, PagedAttention, schedulers (411 papers)
 - [Attention Kernels](topics/attention-kernels.md) — FlashAttention, FlashInfer, IO-aware attention (136 papers)
 - [GPU Kernels & Performance Engineering](topics/gpu-kernels.md) — roofline model, GEMM/scan kernel classics, Triton, LLM kernel-generation benchmarks (148 papers)
-- [Recurrent & Looped Architectures](topics/recurrent-architectures.md) — looped/recurrent transformers, latent reasoning, adaptive depth (525 papers)
+- [Recurrent & Looped Architectures](topics/recurrent-architectures.md) — looped/recurrent transformers, latent reasoning, adaptive depth (533 papers)
 - [Model & Technical Reports](topics/model-reports.md) — model reports with inference-relevant findings (MLA lineage, sparse attention, MoE, open-weight families) (186 papers)
-- [Foundational & Frequently-Cited Works](topics/foundational.md) — transformer architecture, pretraining/scaling, efficient-attention lineage, surveys (66,429 papers)
-- [LoRA & Adapters](topics/lora.md) — LoRA serving, multi-tenant adapter kernels, adapter formats (206 papers)
-- [Weight-Space Programming](topics/weight-space-programming.md) — LLMs that read and write neural network weights: weight-space learning, parameter generation, and model editing and merging in weight space (67 papers)
+- [Foundational & Frequently-Cited Works](topics/foundational.md) — transformer architecture, pretraining/scaling, efficient-attention lineage, surveys (66,878 papers)
+- [LoRA & Adapters](topics/lora.md) — LoRA serving, multi-tenant adapter kernels, adapter formats (224 papers)
+- [Weight-Space Programming](topics/weight-space-programming.md) — LLMs that read and write neural network weights: weight-space learning, parameter generation, and model editing and merging in weight space (125 papers)
   - [Weight-space programming](topics/weight-space-programming.md#weight-space-programming-1) (12 papers)
   - [Surveys & overviews](topics/weight-space-programming.md#surveys--overviews) (1 papers)
   - [Learning in weight space](topics/weight-space-programming.md#learning-in-weight-space) (21 papers)
   - [Generating weights](topics/weight-space-programming.md#generating-weights) (25 papers)
   - [Editing & merging in weight space](topics/weight-space-programming.md#editing--merging-in-weight-space) (8 papers)
 - [Structured & Constrained Decoding](topics/structured-decoding.md) — guided/constrained generation, FSM logit masking (114 papers)
-- [Tokenizers](topics/tokenizers.md) — tokenizer design and its impact on inference (613 papers)
-- [Model Compression](topics/model-compression.md) — pruning, sparsity, distillation (4,385 papers)
-- [Pre-Training](topics/pre-training.md) — scaling laws, compute-optimal training, large training runs (9,710 papers)
+- [Tokenizers](topics/tokenizers.md) — tokenizer design and its impact on inference (614 papers)
+- [Model Compression](topics/model-compression.md) — pruning, sparsity, distillation (4,407 papers)
+- [Pre-Training](topics/pre-training.md) — scaling laws, compute-optimal training, large training runs (9,753 papers)
   - [Scaling laws & compute-optimal training](topics/pre-training.md#scaling-laws--compute-optimal-training) (277 papers)
   - [Pretraining data: curation, mixtures & quality](topics/pre-training.md#pretraining-data-curation-mixtures--quality) (2,416 papers)
   - [Training at scale: distributed systems, parallelism & infrastructure](topics/pre-training.md#training-at-scale-distributed-systems-parallelism--infrastructure) (131 papers)
@@ -253,7 +253,7 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
 - [Llm Memory Systems](topics/llm-memory-systems.md) — (9 papers)
 - [Agent Serving](topics/agent-serving.md) — (23 papers)
 - [Serving Performance Modeling](topics/serving-performance-modeling.md) — (13 papers)
-- [Offloading](topics/offloading.md) — (32 papers)
+- [Offloading](topics/offloading.md) — (41 papers)
 ## Adding papers
 
 Each paper goes in `papers/` (kebab-case filename with arXiv ID) and gets a row in its primary topic's table (under the matching subsection heading, where the topic has subsections) with an arXiv link, authors, date added, an Importance score (see below), and a one-line summary. Entries are not constrained to arXiv: a work published only as a technical blog post, report, or other primary source gets a row linking that source, with no PDF required. Insert the row in the table's reading order: by Importance first, then foundational-before-recent within the same tier.
@@ -270,5 +270,5 @@ Every paper carries an Importance score for a reader working through LLM inferen
 
 ## Stats
 
-- 108,477 papers across 25 topics as of 2026-12-18
+- 109,113 papers across 25 topics as of 2026-12-18
 - 8,636 PDFs in papers/
