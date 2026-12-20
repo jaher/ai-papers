@@ -4,7 +4,7 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
 
 ## Topics
 
-- [Speculative Decoding](topics/speculative-decoding.md) — draft-and-verify decoding, drafter designs (345 papers)
+- [Speculative Decoding](topics/speculative-decoding.md) — draft-and-verify decoding, drafter designs (346 papers)
 - [KV-Cache Compression](topics/kv-cache-compression.md) — unified/token-type-aware schemes, low-rank compression, bit-rank allocation (315 papers)
 - [KV-Cache Eviction & Management](topics/kv-cache-eviction.md) — eviction scoring, adaptive budgets, capacity planning (124 papers)
 - [Quantization](topics/quantization.md) — weight/activation/state quantization for inference (1,494 papers)
@@ -13,11 +13,11 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
 - [Serving Engines](topics/serving-engines.md) — vLLM, SGLang, PagedAttention, schedulers (465 papers)
 - [Attention Kernels](topics/attention-kernels.md) — FlashAttention, FlashInfer, IO-aware attention (142 papers)
 - [GPU Kernels & Performance Engineering](topics/gpu-kernels.md) — roofline model, GEMM/scan kernel classics, Triton, LLM kernel-generation benchmarks (165 papers)
-- [Recurrent & Looped Architectures](topics/recurrent-architectures.md) — looped/recurrent transformers, latent reasoning, adaptive depth (557 papers)
+- [Recurrent & Looped Architectures](topics/recurrent-architectures.md) — looped/recurrent transformers, latent reasoning, adaptive depth (558 papers)
 - [Model & Technical Reports](topics/model-reports.md) — model reports with inference-relevant findings (MLA lineage, sparse attention, MoE, open-weight families) (186 papers)
-- [Foundational & Frequently-Cited Works](topics/foundational.md) — transformer architecture, pretraining/scaling, efficient-attention lineage, surveys (69,300 papers)
+- [Foundational & Frequently-Cited Works](topics/foundational.md) — transformer architecture, pretraining/scaling, efficient-attention lineage, surveys (69,317 papers)
 - [LoRA & Adapters](topics/lora.md) — LoRA serving, multi-tenant adapter kernels, adapter formats (236 papers)
-- [Weight-Space Programming](topics/weight-space-programming.md) — LLMs that read and write neural network weights: weight-space learning, parameter generation, and model editing and merging in weight space (125 papers)
+- [Weight-Space Programming](topics/weight-space-programming.md) — LLMs that read and write neural network weights: weight-space learning, parameter generation, and model editing and merging in weight space (135 papers)
   - [Weight-space programming](topics/weight-space-programming.md#weight-space-programming-1) (68 papers)
   - [Surveys & overviews](topics/weight-space-programming.md#surveys--overviews) (1 papers)
   - [Learning in weight space](topics/weight-space-programming.md#learning-in-weight-space) (23 papers)
@@ -25,7 +25,7 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
   - [Editing & merging in weight space](topics/weight-space-programming.md#editing--merging-in-weight-space) (8 papers)
 - [Structured & Constrained Decoding](topics/structured-decoding.md) — guided/constrained generation, FSM logit masking (126 papers)
 - [Tokenizers](topics/tokenizers.md) — tokenizer design and its impact on inference (650 papers)
-- [Model Compression](topics/model-compression.md) — pruning, sparsity, distillation (4,486 papers)
+- [Model Compression](topics/model-compression.md) — pruning, sparsity, distillation (4,520 papers)
 - [Pre-Training](topics/pre-training.md) — scaling laws, compute-optimal training, large training runs (10,047 papers)
   - [Scaling laws & compute-optimal training](topics/pre-training/part-001.md#scaling-laws--compute-optimal-training) (332 papers)
   - [Pretraining data: curation, mixtures & quality](topics/pre-training/part-001.md#pretraining-data-curation-mixtures--quality) (2,485 papers)
@@ -77,7 +77,7 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
   - [Other surveys, benchmarks & evaluation](topics/pre-training/part-013.md#other-surveys-benchmarks--evaluation) (144 papers)
   - [Safety, privacy & robustness](topics/pre-training/part-013.md#safety-privacy--robustness) (627 papers)
   - [Other pre-training papers](topics/pre-training/part-014.md#other-pre-training-papers) (911 papers)
-- [Post-Training](topics/post-training.md) — instruction tuning, RLHF/RLAIF, preference optimization, RL methods (10,285 papers)
+- [Post-Training](topics/post-training.md) — instruction tuning, RLHF/RLAIF, preference optimization, RL methods (10,296 papers)
   - [Surveys & overviews](topics/post-training/part-001.md#surveys--overviews) (374 papers)
   - [Policy gradients & actor-critic](topics/post-training/part-001.md#policy-gradients--actor-critic) (307 papers)
   - [Value-based methods & Q-learning](topics/post-training/part-002.md#value-based-methods--q-learning) (206 papers)
@@ -247,7 +247,7 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
   - [Frameworks for web, GUI & embodied agents](topics/harnesses/part-018.md#frameworks-for-web-gui--embodied-agents) (20 papers)
   - [Embodied agents](topics/harnesses/part-018.md#embodied-agents) (173 papers)
   - [Other web, GUI & embodied agents](topics/harnesses/part-018.md#other-web-gui--embodied-agents) (218 papers)
-- [Recursive Self-Improvement](topics/recursive-self-improvement.md) — agents that recursively improve themselves, their harness, or their own weights; RSI benchmarks and methods, self-evolving agents and skills, model–harness co-evolution (485 papers)
+- [Recursive Self-Improvement](topics/recursive-self-improvement.md) — agents that recursively improve themselves, their harness, or their own weights; RSI benchmarks and methods, self-evolving agents and skills, model–harness co-evolution (486 papers)
   - [Recursive self-improvement](topics/recursive-self-improvement.md#recursive-self-improvement-1) (301 papers)
   - [Self-evolving agents & skills](topics/recursive-self-improvement.md#self-evolving-agents--skills) (184 papers)
 - [Llm Memory Systems](topics/llm-memory-systems.md) — (16 papers)
@@ -270,5 +270,5 @@ Every paper carries an Importance score for a reader working through LLM inferen
 
 ## Stats
 
-- 112,554 papers across 25 topics as of 2026-12-20
+- 112,629 papers across 25 topics as of 2026-12-20
 - 8,636 PDFs in papers/
