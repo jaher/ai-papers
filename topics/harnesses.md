@@ -2,7 +2,7 @@
 
 Agent harnesses and orchestration runtimes: tool-use loops, model–tool boundary controllers, decision/context reuse, harness self-improvement, and the token/cost efficiency of agent scaffolding.
 
-This topic is sliced into 20 parts so GitHub can render it (12,925 papers total). Parts are in reading order; add new rows to the part holding the target section, then run `python3 tools/slice_topics.py` to re-balance.
+This topic is sliced into 20 parts so GitHub can render it (13,104 papers total). Parts are in reading order; add new rows to the part holding the target section, then run `python3 tools/slice_topics.py` to re-balance.
 
 ## Contents
 
@@ -13,11 +13,11 @@ This topic is sliced into 20 parts so GitHub can render it (12,925 papers total)
 | [Part 003](harnesses/part-003.md) | 755 | General agent benchmarks |
 | [Part 004](harnesses/part-004.md) | 658 | Evaluation methods & analysis; Other benchmarks & environments |
 | [Part 005](harnesses/part-005.md) | 466 | Multi-agent systems & orchestration |
-| [Part 006](harnesses/part-006.md) | 538 | Frameworks & platforms; Prompt & workflow optimization |
-| [Part 007](harnesses/part-007.md) | 691 | Security, attacks & defenses; Tools, MCP & protocols; Data, research & science agents; AGI, theory & foundations; +2 more sections |
-| [Part 008](harnesses/part-008.md) | 733 | Robotic manipulation & robot learning; Video generation & diffusion; Conversational agents & dialogue; Code & software agents; +4 more sections |
-| [Part 009](harnesses/part-009.md) | 740 | Visual perception & understanding; Interactive agents; Human-AI interaction; Autonomous agents; +7 more sections |
-| [Part 010](harnesses/part-010.md) | 455 | Large language model agents; LLM agents; Self-evolving agents; Agent systems & environments; +4 more sections |
+| [Part 006](harnesses/part-006.md) | 606 | Frameworks & platforms |
+| [Part 007](harnesses/part-007.md) | 707 | Prompt & workflow optimization; Security, attacks & defenses; Tools, MCP & protocols; Data, research & science agents; +2 more sections |
+| [Part 008](harnesses/part-008.md) | 753 | Vision-and-language navigation; Robotic manipulation & robot learning; Video generation & diffusion; Conversational agents & dialogue; +4 more sections |
+| [Part 009](harnesses/part-009.md) | 761 | Vision-language & multimodal agents; Visual perception & understanding; Interactive agents; Human-AI interaction; +6 more sections |
+| [Part 010](harnesses/part-010.md) | 509 | Control & policy learning; ChatGPT & GPT agents; Large language model agents; LLM agents; +6 more sections |
 | [Part 011](harnesses/part-011.md) | 759 | General agents |
 | [Part 012](harnesses/part-012.md) | 687 | Computer vision & perception; Methods, optimization & theory; Other general agents; Emergent communication & language learning; +11 more sections |
 | [Part 013](harnesses/part-013.md) | 592 | Reinforcement learning for agents |
