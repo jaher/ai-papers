@@ -2,7 +2,7 @@
 
 Agent harnesses and orchestration runtimes: tool-use loops, model–tool boundary controllers, decision/context reuse, harness self-improvement, and the token/cost efficiency of agent scaffolding.
 
-This topic is sliced into 20 parts so GitHub can render it (12,924 papers total). Parts are in reading order; add new rows to the part holding the target section, then run `python3 tools/slice_topics.py` to re-balance.
+This topic is sliced into 20 parts so GitHub can render it (12,925 papers total). Parts are in reading order; add new rows to the part holding the target section, then run `python3 tools/slice_topics.py` to re-balance.
 
 ## Contents
 
@@ -12,7 +12,7 @@ This topic is sliced into 20 parts so GitHub can render it (12,924 papers total)
 | [Part 002](harnesses/part-002.md) | 555 | Multi-agent benchmarks; Safety, security & trust benchmarks; Scientific & research benchmarks; Long-horizon & memory benchmarks |
 | [Part 003](harnesses/part-003.md) | 755 | General agent benchmarks |
 | [Part 004](harnesses/part-004.md) | 658 | Evaluation methods & analysis; Other benchmarks & environments |
-| [Part 005](harnesses/part-005.md) | 465 | Multi-agent systems & orchestration |
+| [Part 005](harnesses/part-005.md) | 466 | Multi-agent systems & orchestration |
 | [Part 006](harnesses/part-006.md) | 538 | Frameworks & platforms; Prompt & workflow optimization |
 | [Part 007](harnesses/part-007.md) | 691 | Security, attacks & defenses; Tools, MCP & protocols; Data, research & science agents; AGI, theory & foundations; +2 more sections |
 | [Part 008](harnesses/part-008.md) | 733 | Robotic manipulation & robot learning; Video generation & diffusion; Conversational agents & dialogue; Code & software agents; +4 more sections |
