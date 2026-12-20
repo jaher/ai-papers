@@ -15,7 +15,7 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
 - [GPU Kernels & Performance Engineering](topics/gpu-kernels.md) — roofline model, GEMM/scan kernel classics, Triton, LLM kernel-generation benchmarks (165 papers)
 - [Recurrent & Looped Architectures](topics/recurrent-architectures.md) — looped/recurrent transformers, latent reasoning, adaptive depth (554 papers)
 - [Model & Technical Reports](topics/model-reports.md) — model reports with inference-relevant findings (MLA lineage, sparse attention, MoE, open-weight families) (186 papers)
-- [Foundational & Frequently-Cited Works](topics/foundational.md) — transformer architecture, pretraining/scaling, efficient-attention lineage, surveys (69,209 papers)
+- [Foundational & Frequently-Cited Works](topics/foundational.md) — transformer architecture, pretraining/scaling, efficient-attention lineage, surveys (69,213 papers)
 - [LoRA & Adapters](topics/lora.md) — LoRA serving, multi-tenant adapter kernels, adapter formats (236 papers)
 - [Weight-Space Programming](topics/weight-space-programming.md) — LLMs that read and write neural network weights: weight-space learning, parameter generation, and model editing and merging in weight space (125 papers)
   - [Weight-space programming](topics/weight-space-programming.md#weight-space-programming-1) (68 papers)
@@ -77,7 +77,7 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
   - [Other surveys, benchmarks & evaluation](topics/pre-training.md#other-surveys-benchmarks--evaluation) (144 papers)
   - [Safety, privacy & robustness](topics/pre-training.md#safety-privacy--robustness) (627 papers)
   - [Other pre-training papers](topics/pre-training.md#other-pre-training-papers) (909 papers)
-- [Post-Training](topics/post-training.md) — instruction tuning, RLHF/RLAIF, preference optimization, RL methods (10,212 papers)
+- [Post-Training](topics/post-training.md) — instruction tuning, RLHF/RLAIF, preference optimization, RL methods (10,213 papers)
   - [Surveys & overviews](topics/post-training.md#surveys--overviews) (303 papers)
   - [Policy gradients & actor-critic](topics/post-training.md#policy-gradients--actor-critic) (307 papers)
   - [Value-based methods & Q-learning](topics/post-training.md#value-based-methods--q-learning) (206 papers)
@@ -247,7 +247,7 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
   - [Frameworks for web, GUI & embodied agents](topics/harnesses.md#frameworks-for-web-gui--embodied-agents) (20 papers)
   - [Embodied agents](topics/harnesses.md#embodied-agents) (173 papers)
   - [Other web, GUI & embodied agents](topics/harnesses.md#other-web-gui--embodied-agents) (216 papers)
-- [Recursive Self-Improvement](topics/recursive-self-improvement.md) — agents that recursively improve themselves, their harness, or their own weights; RSI benchmarks and methods, self-evolving agents and skills, model–harness co-evolution (467 papers)
+- [Recursive Self-Improvement](topics/recursive-self-improvement.md) — agents that recursively improve themselves, their harness, or their own weights; RSI benchmarks and methods, self-evolving agents and skills, model–harness co-evolution (473 papers)
   - [Recursive self-improvement](topics/recursive-self-improvement.md#recursive-self-improvement-1) (283 papers)
   - [Self-evolving agents & skills](topics/recursive-self-improvement.md#self-evolving-agents--skills) (184 papers)
 - [Llm Memory Systems](topics/llm-memory-systems.md) — (16 papers)
@@ -270,5 +270,5 @@ Every paper carries an Importance score for a reader working through LLM inferen
 
 ## Stats
 
-- 112,327 papers across 25 topics as of 2026-12-20
+- 112,338 papers across 25 topics as of 2026-12-20
 - 8,636 PDFs in papers/
