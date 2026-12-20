@@ -2,16 +2,16 @@
 
 Agent harnesses and orchestration runtimes: tool-use loops, model–tool boundary controllers, decision/context reuse, harness self-improvement, and the token/cost efficiency of agent scaffolding.
 
-This topic is sliced into 20 parts so GitHub can render it (12,678 papers total). Parts are in reading order; add new rows to the part holding the target section, then run `python3 tools/slice_topics.py` to re-balance.
+This topic is sliced into 20 parts so GitHub can render it (12,923 papers total). Parts are in reading order; add new rows to the part holding the target section, then run `python3 tools/slice_topics.py` to re-balance.
 
 ## Contents
 
 | Part | Papers | Contents |
 |---|---:|---|
-| [Part 001](harnesses/part-001.md) | 732 | Surveys & overviews; Software engineering & coding benchmarks; Web, GUI & mobile benchmarks; Multi-agent benchmarks |
-| [Part 002](harnesses/part-002.md) | 737 | Safety, security & trust benchmarks; Scientific & research benchmarks; Long-horizon & memory benchmarks; General agent benchmarks |
-| [Part 003](harnesses/part-003.md) | 458 | from “Paper2Web: Let's Make Your Paper Alive!…” |
-| [Part 004](harnesses/part-004.md) | 466 | Evaluation methods & analysis; Other benchmarks & environments |
+| [Part 001](harnesses/part-001.md) | 670 | Surveys & overviews; Software engineering & coding benchmarks; Web, GUI & mobile benchmarks |
+| [Part 002](harnesses/part-002.md) | 555 | Multi-agent benchmarks; Safety, security & trust benchmarks; Scientific & research benchmarks; Long-horizon & memory benchmarks |
+| [Part 003](harnesses/part-003.md) | 755 | General agent benchmarks |
+| [Part 004](harnesses/part-004.md) | 658 | Evaluation methods & analysis; Other benchmarks & environments |
 | [Part 005](harnesses/part-005.md) | 465 | Multi-agent systems & orchestration |
 | [Part 006](harnesses/part-006.md) | 538 | Frameworks & platforms; Prompt & workflow optimization |
 | [Part 007](harnesses/part-007.md) | 690 | Security, attacks & defenses; Tools, MCP & protocols; Data, research & science agents; AGI, theory & foundations; +2 more sections |
