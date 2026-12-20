@@ -5,9 +5,9 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
 ## Topics
 
 - [Speculative Decoding](topics/speculative-decoding.md) — draft-and-verify decoding, drafter designs (345 papers)
-- [KV-Cache Compression](topics/kv-cache-compression.md) — unified/token-type-aware schemes, low-rank compression, bit-rank allocation (310 papers)
+- [KV-Cache Compression](topics/kv-cache-compression.md) — unified/token-type-aware schemes, low-rank compression, bit-rank allocation (315 papers)
 - [KV-Cache Eviction & Management](topics/kv-cache-eviction.md) — eviction scoring, adaptive budgets, capacity planning (124 papers)
-- [Quantization](topics/quantization.md) — weight/activation/state quantization for inference (1,487 papers)
+- [Quantization](topics/quantization.md) — weight/activation/state quantization for inference (1,494 papers)
 - [Long-Context Memory Compression](topics/long-context-memory-compression.md) — compressing long contexts into memory embeddings (89 papers)
 - [Distributed Inference](topics/distributed-inference.md) — disaggregated serving, phase splitting, model parallelism, AI-HPC cluster design (197 papers)
 - [Serving Engines](topics/serving-engines.md) — vLLM, SGLang, PagedAttention, schedulers (465 papers)
@@ -15,7 +15,7 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
 - [GPU Kernels & Performance Engineering](topics/gpu-kernels.md) — roofline model, GEMM/scan kernel classics, Triton, LLM kernel-generation benchmarks (165 papers)
 - [Recurrent & Looped Architectures](topics/recurrent-architectures.md) — looped/recurrent transformers, latent reasoning, adaptive depth (557 papers)
 - [Model & Technical Reports](topics/model-reports.md) — model reports with inference-relevant findings (MLA lineage, sparse attention, MoE, open-weight families) (186 papers)
-- [Foundational & Frequently-Cited Works](topics/foundational.md) — transformer architecture, pretraining/scaling, efficient-attention lineage, surveys (69,299 papers)
+- [Foundational & Frequently-Cited Works](topics/foundational.md) — transformer architecture, pretraining/scaling, efficient-attention lineage, surveys (69,300 papers)
 - [LoRA & Adapters](topics/lora.md) — LoRA serving, multi-tenant adapter kernels, adapter formats (236 papers)
 - [Weight-Space Programming](topics/weight-space-programming.md) — LLMs that read and write neural network weights: weight-space learning, parameter generation, and model editing and merging in weight space (125 papers)
   - [Weight-space programming](topics/weight-space-programming.md#weight-space-programming-1) (68 papers)
@@ -270,5 +270,5 @@ Every paper carries an Importance score for a reader working through LLM inferen
 
 ## Stats
 
-- 112,459 papers across 25 topics as of 2026-12-20
+- 112,554 papers across 25 topics as of 2026-12-20
 - 8,636 PDFs in papers/
