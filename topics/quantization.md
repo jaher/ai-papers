@@ -2,11 +2,11 @@
 
 Papers on weight/activation/state quantization for inference — including KV-cache quantization and recurrent-state quantization.
 
-This topic is sliced into 2 parts so GitHub can render it (1,494 papers total). Parts are in reading order; add new rows to the part holding the target section, then run `python3 tools/slice_topics.py` to re-balance.
+This topic is sliced into 2 parts so GitHub can render it (1,500 papers total). Parts are in reading order; add new rows to the part holding the target section, then run `python3 tools/slice_topics.py` to re-balance.
 
 ## Contents
 
 | Part | Papers | Contents |
 |---|---:|---|
-| [Part 001](quantization/part-001.md) | 796 | from “Mixed Precision Training…” |
-| [Part 002](quantization/part-002.md) | 698 | from “Rethinking Keypoint Representations: Modeling Keypoints and Poses as Objects for…” |
+| [Part 001](quantization/part-001.md) | 795 | from “Mixed Precision Training…” |
+| [Part 002](quantization/part-002.md) | 705 | from “Object-Aware Regularization for Addressing Causal Confusion in Imitation Learnin…” |
