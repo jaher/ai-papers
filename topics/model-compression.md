@@ -2,15 +2,15 @@
 
 Pruning, sparsity, and distillation for smaller, faster inference models.
 
-This topic is sliced into 6 parts so GitHub can render it (4,521 papers total). Parts are in reading order; add new rows to the part holding the target section, then run `python3 tools/slice_topics.py` to re-balance.
+This topic is sliced into 6 parts so GitHub can render it (4,535 papers total). Parts are in reading order; add new rows to the part holding the target section, then run `python3 tools/slice_topics.py` to re-balance.
 
 ## Contents
 
 | Part | Papers | Contents |
 |---|---:|---|
 | [Part 001](model-compression/part-001.md) | 780 | from “Distilling the Knowledge in a Neural Network…” |
-| [Part 002](model-compression/part-002.md) | 773 | from “Efficient Multi-modal Long Context Learning for Training-free Adaptation…” |
-| [Part 003](model-compression/part-003.md) | 794 | from “MetaPruning: Meta Learning for Automatic Neural Network Channel Pruning…” |
-| [Part 004](model-compression/part-004.md) | 783 | from “Provable and Efficient Continual Representation Learning…” |
-| [Part 005](model-compression/part-005.md) | 776 | from “Contextualization Distillation from Large Language Model for Knowledge Graph Com…” |
-| [Part 006](model-compression/part-006.md) | 615 | from “FlashMoE: Fast Distributed MoE in a Single Kernel…” |
+| [Part 002](model-compression/part-002.md) | 774 | from “MiniLongBench: The Low-cost Long Context Understanding Benchmark for Large Langu…” |
+| [Part 003](model-compression/part-003.md) | 794 | from “Knowledge-aware Complementary Product Representation Learning…” |
+| [Part 004](model-compression/part-004.md) | 784 | from “General Cyclical Training of Neural Networks…” |
+| [Part 005](model-compression/part-005.md) | 776 | from “Consistent3D: Towards Consistent High-Fidelity Text-to-3D Generation with Determ…” |
+| [Part 006](model-compression/part-006.md) | 627 | from “SenseFlow: Scaling Distribution Matching for Flow-based Text-to-Image Distillati…” |
