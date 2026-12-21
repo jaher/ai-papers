@@ -2,13 +2,13 @@
 
 Agent harnesses and orchestration runtimes: tool-use loops, model–tool boundary controllers, decision/context reuse, harness self-improvement, and the token/cost efficiency of agent scaffolding.
 
-This topic is sliced into 21 parts so GitHub can render it (13,335 papers total). Parts are in reading order; add new rows to the part holding the target section, then run `python3 tools/slice_topics.py` to re-balance.
+This topic is sliced into 21 parts so GitHub can render it (13,336 papers total). Parts are in reading order; add new rows to the part holding the target section, then run `python3 tools/slice_topics.py` to re-balance.
 
 ## Contents
 
 | Part | Papers | Contents |
 |---|---:|---|
-| [Part 001](harnesses/part-001.md) | 696 | Surveys & overviews; Software engineering & coding benchmarks; Web, GUI & mobile benchmarks |
+| [Part 001](harnesses/part-001.md) | 697 | Surveys & overviews; Software engineering & coding benchmarks; Web, GUI & mobile benchmarks |
 | [Part 002](harnesses/part-002.md) | 555 | Multi-agent benchmarks; Safety, security & trust benchmarks; Scientific & research benchmarks; Long-horizon & memory benchmarks |
 | [Part 003](harnesses/part-003.md) | 753 | General agent benchmarks |
 | [Part 004](harnesses/part-004.md) | 667 | Evaluation methods & analysis; Other benchmarks & environments |
