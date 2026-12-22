@@ -2,13 +2,13 @@
 
 Everything after pre-training: instruction tuning, RLHF/RLAIF, preference optimization, and RL training methods that turn base models into assistants and reasoners.
 
-This topic is sliced into 16 parts so GitHub can render it (10,541 papers total). Parts are in reading order; add new rows to the part holding the target section, then run `python3 tools/slice_topics.py` to re-balance.
+This topic is sliced into 16 parts so GitHub can render it (10,543 papers total). Parts are in reading order; add new rows to the part holding the target section, then run `python3 tools/slice_topics.py` to re-balance.
 
 ## Contents
 
 | Part | Papers | Contents |
 |---|---:|---|
-| [Part 001](post-training/part-001.md) | 541 | Surveys & overviews |
+| [Part 001](post-training/part-001.md) | 543 | Surveys & overviews |
 | [Part 002](post-training/part-002.md) | 596 | Policy gradients & actor-critic; Value-based methods & Q-learning; Meta-learning & learning to learn |
 | [Part 003](post-training/part-003.md) | 680 | Offline RL; Exploration & intrinsic motivation; Theory, convergence & optimization |
 | [Part 004](post-training/part-004.md) | 606 | Environments, frameworks & benchmarks |
