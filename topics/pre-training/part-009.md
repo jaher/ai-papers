@@ -7,6 +7,7 @@
 <!-- slice:table-header -->
 | Paper | Importance | arXiv | Authors | Published | Added | Summary |
 |---|---|---|---|---|---|---|
+| PointWAM: 3D World Action Modeling for Dexterous Robotic Manipulation | ★★☆☆☆ | [2610.02840](https://arxiv.org/abs/2610.02840) | Chunghyun Park et al. | 2026-10-02 | 2026-12-03 | World action models jointly learn to forecast world dynamics and predict robot actions, such that the learned internal world dynamics guide accurate actions. Cited from the Scaling Online Exploration for Robot (2610.22496) reference crawl. |
 | H-JEPA: End-to-End Learning of Hierarchical World Models for Visual Planning | ★★☆☆☆ | [2610.06805](https://arxiv.org/abs/2610.06805) | Wancong Zhang et al. | 2026-10-05 | 2026-12-15 | Long-horizon planning with latent world models requires reasoning across timescales and levels of abstraction. Cited from the Reading, Writing, Sharing, and (2610.31668) reference crawl. |
 
 Surveys, benchmarks, and evaluations of pretraining and pretrained models.
