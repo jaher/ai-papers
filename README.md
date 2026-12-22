@@ -10,12 +10,12 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
 - [Quantization](topics/quantization.md) — weight/activation/state quantization for inference (1,527 papers)
 - [Long-Context Memory Compression](topics/long-context-memory-compression.md) — compressing long contexts into memory embeddings (115 papers)
 - [Distributed Inference](topics/distributed-inference.md) — disaggregated serving, phase splitting, model parallelism, AI-HPC cluster design (202 papers)
-- [Serving Engines](topics/serving-engines.md) — vLLM, SGLang, PagedAttention, schedulers (499 papers)
+- [Serving Engines](topics/serving-engines.md) — vLLM, SGLang, PagedAttention, schedulers (507 papers)
 - [Attention Kernels](topics/attention-kernels.md) — FlashAttention, FlashInfer, IO-aware attention (145 papers)
 - [GPU Kernels & Performance Engineering](topics/gpu-kernels.md) — roofline model, GEMM/scan kernel classics, Triton, LLM kernel-generation benchmarks (169 papers)
-- [Recurrent & Looped Architectures](topics/recurrent-architectures.md) — looped/recurrent transformers, latent reasoning, adaptive depth (725 papers)
+- [Recurrent & Looped Architectures](topics/recurrent-architectures.md) — looped/recurrent transformers, latent reasoning, adaptive depth (737 papers)
 - [Model & Technical Reports](topics/model-reports.md) — model reports with inference-relevant findings (MLA lineage, sparse attention, MoE, open-weight families) (186 papers)
-- [Foundational & Frequently-Cited Works](topics/foundational.md) — transformer architecture, pretraining/scaling, efficient-attention lineage, surveys (73,400 papers)
+- [Foundational & Frequently-Cited Works](topics/foundational.md) — transformer architecture, pretraining/scaling, efficient-attention lineage, surveys (73,518 papers)
 - [LoRA & Adapters](topics/lora.md) — LoRA serving, multi-tenant adapter kernels, adapter formats (296 papers)
 - [Weight-Space Programming](topics/weight-space-programming.md) — LLMs that read and write neural network weights: weight-space learning, parameter generation, and model editing and merging in weight space (136 papers)
   - [Weight-space programming](topics/weight-space-programming.md#weight-space-programming-1) (79 papers)
@@ -24,9 +24,9 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
   - [Generating weights](topics/weight-space-programming.md#generating-weights) (25 papers)
   - [Editing & merging in weight space](topics/weight-space-programming.md#editing--merging-in-weight-space) (8 papers)
 - [Structured & Constrained Decoding](topics/structured-decoding.md) — guided/constrained generation, FSM logit masking (126 papers)
-- [Tokenizers](topics/tokenizers.md) — tokenizer design and its impact on inference (665 papers)
-- [Model Compression](topics/model-compression.md) — pruning, sparsity, distillation (4,589 papers)
-- [Pre-Training](topics/pre-training.md) — scaling laws, compute-optimal training, large training runs (10,850 papers)
+- [Tokenizers](topics/tokenizers.md) — tokenizer design and its impact on inference (666 papers)
+- [Model Compression](topics/model-compression.md) — pruning, sparsity, distillation (4,590 papers)
+- [Pre-Training](topics/pre-training.md) — scaling laws, compute-optimal training, large training runs (10,851 papers)
   - [Scaling laws & compute-optimal training](topics/pre-training/part-001.md#scaling-laws--compute-optimal-training) (638 papers)
   - [Pretraining data: curation, mixtures & quality](topics/pre-training/part-001.md#pretraining-data-curation-mixtures--quality) (2,549 papers)
   - [Training at scale: distributed systems, parallelism & infrastructure](topics/pre-training/part-004.md#training-at-scale-distributed-systems-parallelism--infrastructure) (134 papers)
@@ -34,7 +34,7 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
   - [Continual, mid-training & adaptation](topics/pre-training/part-005.md#continual-mid-training--adaptation) (185 papers)
   - [Multimodal & vision-language pretraining](topics/pre-training/part-006.md#multimodal--vision-language-pretraining) (297 papers)
   - [Domain & specialized pretraining](topics/pre-training/part-006.md#domain--specialized-pretraining) (283 papers)
-  - [Understanding pretraining: generalization, memorization & in-context learning](topics/pre-training/part-007.md#understanding-pretraining-generalization-memorization--in-context-learning) (480 papers)
+  - [Understanding pretraining: generalization, memorization & in-context learning](topics/pre-training/part-007.md#understanding-pretraining-generalization-memorization--in-context-learning) (481 papers)
   - [Architectures, objectives & long-context](topics/pre-training/part-007.md#architectures-objectives--long-context) (321 papers)
   - [Vision, 3D & perception](topics/pre-training/part-008.md#vision-3d--perception) (461 papers)
   - [Object detection](topics/pre-training/part-008.md#object-detection) (93 papers)
@@ -253,7 +253,7 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
 - [Llm Memory Systems](topics/llm-memory-systems.md) — (16 papers)
 - [Agent Serving](topics/agent-serving.md) — (23 papers)
 - [Serving Performance Modeling](topics/serving-performance-modeling.md) — (13 papers)
-- [Offloading](topics/offloading.md) — (93 papers)
+- [Offloading](topics/offloading.md) — (98 papers)
 ## Adding papers
 
 Each paper goes in `papers/` (kebab-case filename with arXiv ID) and gets a row in its primary topic's table (under the matching subsection heading, where the topic has subsections) with an arXiv link, authors, date added, an Importance score (see below), and a one-line summary. Entries are not constrained to arXiv: a work published only as a technical blog post, report, or other primary source gets a row linking that source, with no PDF required. Insert the row in the table's reading order: by Importance first, then foundational-before-recent within the same tier. Large topics are sliced into `topics/<slug>/part-NNN.md` parts (with `topics/<slug>.md` as the contents index) so GitHub can render them: insert the row in the part holding the target section, then run `python3 tools/slice_topics.py` to re-balance parts and links (see `AGENTS.md`).
@@ -270,5 +270,5 @@ Every paper carries an Importance score for a reader working through LLM inferen
 
 ## Stats
 
-- 115,728 papers across 25 topics as of 2026-12-21
+- 119,069 papers across 25 topics as of 2026-12-22
 - 8,636 PDFs in papers/
