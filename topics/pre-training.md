@@ -2,7 +2,7 @@
 
 How base models are trained: scaling laws, compute-optimal training, architectures at scale, and the training runs that define each generation.
 
-This topic is sliced into 16 parts so GitHub can render it (10,895 papers total). Parts are in reading order; add new rows to the part holding the target section, then run `python3 tools/slice_topics.py` to re-balance.
+This topic is sliced into 16 parts so GitHub can render it (10,899 papers total). Parts are in reading order; add new rows to the part holding the target section, then run `python3 tools/slice_topics.py` to re-balance.
 
 ## Contents
 
@@ -20,7 +20,7 @@ This topic is sliced into 16 parts so GitHub can render it (10,895 papers total)
 | [Part 010](pre-training/part-010.md) | 656 | Robotics & embodied evaluation; Datasets; Synthetic data & augmentation; Training data; +3 more sections |
 | [Part 011](pre-training/part-011.md) | 719 | Retrieval & knowledge; Self-supervised learning; Scaling laws; Efficient training & inference; +8 more sections |
 | [Part 012](pre-training/part-012.md) | 714 | Code & domain language models; Large language models; Language models; Text generation & prompting; +5 more sections |
-| [Part 013](pre-training/part-013.md) | 739 | Surveys & overviews; Other surveys, benchmarks & evaluation |
+| [Part 013](pre-training/part-013.md) | 743 | Surveys & overviews; Other surveys, benchmarks & evaluation |
 | [Part 014](pre-training/part-014.md) | 635 | Safety, privacy & robustness |
 | [Part 015](pre-training/part-015.md) | 699 | Other pre-training papers |
 | [Part 016](pre-training/part-016.md) | 339 | from “Generalizing Importance Weighting to A Universal Solver for Distribution Shift P…” |
