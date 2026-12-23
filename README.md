@@ -5,17 +5,17 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
 ## Topics
 
 - [Speculative Decoding](topics/speculative-decoding.md) — draft-and-verify decoding, drafter designs (356 papers)
-- [KV-Cache Compression](topics/kv-cache-compression.md) — unified/token-type-aware schemes, low-rank compression, bit-rank allocation (329 papers)
-- [KV-Cache Eviction & Management](topics/kv-cache-eviction.md) — eviction scoring, adaptive budgets, capacity planning (130 papers)
-- [Quantization](topics/quantization.md) — weight/activation/state quantization for inference (1,537 papers)
-- [Long-Context Memory Compression](topics/long-context-memory-compression.md) — compressing long contexts into memory embeddings (116 papers)
-- [Distributed Inference](topics/distributed-inference.md) — disaggregated serving, phase splitting, model parallelism, AI-HPC cluster design (208 papers)
-- [Serving Engines](topics/serving-engines.md) — vLLM, SGLang, PagedAttention, schedulers (531 papers)
+- [KV-Cache Compression](topics/kv-cache-compression.md) — unified/token-type-aware schemes, low-rank compression, bit-rank allocation (332 papers)
+- [KV-Cache Eviction & Management](topics/kv-cache-eviction.md) — eviction scoring, adaptive budgets, capacity planning (141 papers)
+- [Quantization](topics/quantization.md) — weight/activation/state quantization for inference (1,539 papers)
+- [Long-Context Memory Compression](topics/long-context-memory-compression.md) — compressing long contexts into memory embeddings (117 papers)
+- [Distributed Inference](topics/distributed-inference.md) — disaggregated serving, phase splitting, model parallelism, AI-HPC cluster design (211 papers)
+- [Serving Engines](topics/serving-engines.md) — vLLM, SGLang, PagedAttention, schedulers (541 papers)
 - [Attention Kernels](topics/attention-kernels.md) — FlashAttention, FlashInfer, IO-aware attention (148 papers)
-- [GPU Kernels & Performance Engineering](topics/gpu-kernels.md) — roofline model, GEMM/scan kernel classics, Triton, LLM kernel-generation benchmarks (173 papers)
+- [GPU Kernels & Performance Engineering](topics/gpu-kernels.md) — roofline model, GEMM/scan kernel classics, Triton, LLM kernel-generation benchmarks (174 papers)
 - [Recurrent & Looped Architectures](topics/recurrent-architectures.md) — looped/recurrent transformers, latent reasoning, adaptive depth (737 papers)
 - [Model & Technical Reports](topics/model-reports.md) — model reports with inference-relevant findings (MLA lineage, sparse attention, MoE, open-weight families) (188 papers)
-- [Foundational & Frequently-Cited Works](topics/foundational.md) — transformer architecture, pretraining/scaling, efficient-attention lineage, surveys (74,709 papers)
+- [Foundational & Frequently-Cited Works](topics/foundational.md) — transformer architecture, pretraining/scaling, efficient-attention lineage, surveys (74,786 papers)
 - [LoRA & Adapters](topics/lora.md) — LoRA serving, multi-tenant adapter kernels, adapter formats (305 papers)
 - [Weight-Space Programming](topics/weight-space-programming.md) — LLMs that read and write neural network weights: weight-space learning, parameter generation, and model editing and merging in weight space (136 papers)
   - [Weight-space programming](topics/weight-space-programming.md#weight-space-programming-1) (79 papers)
@@ -253,7 +253,7 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
 - [Llm Memory Systems](topics/llm-memory-systems.md) — (16 papers)
 - [Agent Serving](topics/agent-serving.md) — (23 papers)
 - [Serving Performance Modeling](topics/serving-performance-modeling.md) — (13 papers)
-- [Offloading](topics/offloading.md) — (106 papers)
+- [Offloading](topics/offloading.md) — (108 papers)
 ## Adding papers
 
 Each paper goes in `papers/` (kebab-case filename with arXiv ID) and gets a row in its primary topic's table (under the matching subsection heading, where the topic has subsections) with an arXiv link, authors, date added, an Importance score (see below), and a one-line summary. Entries are not constrained to arXiv: a work published only as a technical blog post, report, or other primary source gets a row linking that source, with no PDF required. Insert the row in the table's reading order: by Importance first, then foundational-before-recent within the same tier. Large topics are sliced into `topics/<slug>/part-NNN.md` parts (with `topics/<slug>.md` as the contents index) so GitHub can render them: insert the row in the part holding the target section, then run `python3 tools/slice_topics.py` to re-balance parts and links (see `AGENTS.md`).
