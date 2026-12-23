@@ -2,7 +2,7 @@
 
 Everything after pre-training: instruction tuning, RLHF/RLAIF, preference optimization, and RL training methods that turn base models into assistants and reasoners.
 
-This topic is sliced into 16 parts so GitHub can render it (10,543 papers total). Parts are in reading order; add new rows to the part holding the target section, then run `python3 tools/slice_topics.py` to re-balance.
+This topic is sliced into 16 parts so GitHub can render it (10,549 papers total). Parts are in reading order; add new rows to the part holding the target section, then run `python3 tools/slice_topics.py` to re-balance.
 
 ## Contents
 
@@ -10,17 +10,17 @@ This topic is sliced into 16 parts so GitHub can render it (10,543 papers total)
 |---|---:|---|
 | [Part 001](post-training/part-001.md) | 543 | Surveys & overviews |
 | [Part 002](post-training/part-002.md) | 596 | Policy gradients & actor-critic; Value-based methods & Q-learning; Meta-learning & learning to learn |
-| [Part 003](post-training/part-003.md) | 680 | Offline RL; Exploration & intrinsic motivation; Theory, convergence & optimization |
-| [Part 004](post-training/part-004.md) | 606 | Environments, frameworks & benchmarks |
+| [Part 003](post-training/part-003.md) | 681 | Offline RL; Exploration & intrinsic motivation; Theory, convergence & optimization |
+| [Part 004](post-training/part-004.md) | 607 | Environments, frameworks & benchmarks |
 | [Part 005](post-training/part-005.md) | 725 | Control, robotics & games; Multi-agent RL foundations; RL for LLMs & language models; Evolutionary & population methods; +2 more sections |
 | [Part 006](post-training/part-006.md) | 735 | RLHF, alignment & steering |
 | [Part 007](post-training/part-007.md) | 427 | Preference optimization |
-| [Part 008](post-training/part-008.md) | 755 | Test-time compute & scaling |
-| [Part 009](post-training/part-009.md) | 727 | RL algorithms for reasoning; Chain-of-thought & long-CoT reasoning; Math & code reasoning |
-| [Part 010](post-training/part-010.md) | 768 | Multimodal reasoning; Curriculum & data-efficient RL; Evaluation, reproducibility & analysis of reasoning; Other reasoning & test-time papers; +1 more sections |
+| [Part 008](post-training/part-008.md) | 756 | Test-time compute & scaling |
+| [Part 009](post-training/part-009.md) | 728 | RL algorithms for reasoning; Chain-of-thought & long-CoT reasoning; Math & code reasoning |
+| [Part 010](post-training/part-010.md) | 769 | Multimodal reasoning; Curriculum & data-efficient RL; Evaluation, reproducibility & analysis of reasoning; Other reasoning & test-time papers; +1 more sections |
 | [Part 011](post-training/part-011.md) | 740 | Reward modeling; Reward-guided preference optimization; RLHF & alignment; Verification & verifiers; +8 more sections |
 | [Part 012](post-training/part-012.md) | 660 | Other reward models & verifiers; Instruction tuning, SFT & distillation; Safe reinforcement learning; Autonomous driving; +1 more sections |
 | [Part 013](post-training/part-013.md) | 741 | Deep reinforcement learning; Policy optimization & gradients; Exploration & intrinsic motivation for agents; Manipulation & robotics; +11 more sections |
 | [Part 014](post-training/part-014.md) | 654 | RL theory & foundations; LLM agents & language RL; RL algorithms & methods; RL in environments & tasks; +7 more sections |
 | [Part 015](post-training/part-015.md) | 782 | Other RL for agents; Evaluation & benchmarks |
-| [Part 016](post-training/part-016.md) | 404 | Multimodal models |
+| [Part 016](post-training/part-016.md) | 405 | Multimodal models |
