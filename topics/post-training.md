@@ -2,7 +2,7 @@
 
 Everything after pre-training: instruction tuning, RLHF/RLAIF, preference optimization, and RL training methods that turn base models into assistants and reasoners.
 
-This topic is sliced into 16 parts so GitHub can render it (10,594 papers total). Parts are in reading order; add new rows to the part holding the target section, then run `python3 tools/slice_topics.py` to re-balance.
+This topic is sliced into 16 parts so GitHub can render it (10,598 papers total). Parts are in reading order; add new rows to the part holding the target section, then run `python3 tools/slice_topics.py` to re-balance.
 
 ## Contents
 
@@ -23,4 +23,4 @@ This topic is sliced into 16 parts so GitHub can render it (10,594 papers total)
 | [Part 013](post-training/part-013.md) | 741 | Deep reinforcement learning; Policy optimization & gradients; Exploration & intrinsic motivation for agents; Manipulation & robotics; +11 more sections |
 | [Part 014](post-training/part-014.md) | 654 | RL theory & foundations; LLM agents & language RL; RL algorithms & methods; RL in environments & tasks; +7 more sections |
 | [Part 015](post-training/part-015.md) | 782 | Other RL for agents; Evaluation & benchmarks |
-| [Part 016](post-training/part-016.md) | 411 | Multimodal models |
+| [Part 016](post-training/part-016.md) | 415 | Multimodal models |
