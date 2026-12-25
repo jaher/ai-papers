@@ -1,5 +1,5 @@
 <!-- slice:header -->
-# Pre-Training — part 3 of 16
+# Pre-Training — part 3 of 17
 
 [← Index](../pre-training.md) · [← Part 002](part-002.md) · [Part 004 →](part-004.md)
 
@@ -7,6 +7,8 @@
 <!-- slice:table-header -->
 | Paper | Importance | arXiv | Authors | Published | Added | Summary |
 |---|---|---|---|---|---|---|
+| Learning from 2D: Contrastive Pixel-to-Point Knowledge Transfer for 3D Pretraining | ★★☆☆☆ | [2104.04687](https://arxiv.org/abs/2104.04687) | Yueh-Cheng Liu et al. | 2021-04-10 | 2026-11-30 | Most 3D neural networks are trained from scratch owing to the lack of large-scale labeled 3D datasets. Cited from the CLIP-FO3D: Learning Free Open-world 3D (2303.04748) reference crawl. |
+| Scalable Marginal Likelihood Estimation for Model Selection in Deep Learning | ★★☆☆☆ | [2104.04975](https://arxiv.org/abs/2104.04975) | Alexander Immer et al. | 2021-04-11 | 2026-12-02 | Marginal-likelihood based model-selection, even though promising, is rarely used in deep learning due to estimation difficulties. Cited from the Bayesian Model Selection, the Marginal (2202.11678) reference crawl. |
 | Family of Origin and Family of Choice: Massively Parallel Lexiconized Iterative Pretraining for Severely Low Resource Machine Translation | ★★☆☆☆ | [2104.05848](https://arxiv.org/abs/2104.05848) | Zhong Zhou, Alex Waibel | 2021-04-12 | 2026-12-03 | We translate a closed text that is known in advance into a severely low resource language by leveraging massive source parallelism. Cited from the Goldfish: Monolingual Language Models (2408.10441) reference crawl. |
 | Generating Datasets with Pretrained Language Models | ★★☆☆☆ | [2104.07540](https://arxiv.org/abs/2104.07540) | Timo Schick, Hinrich Schütze | 2021-04-15 | 2026-11-22 | To obtain high-quality sentence embeddings from pretrained language models (PLMs), they must either be augmented with additional pretraining objectives or finetuned on a large set of labeled text pairs. Cited from the Self-calibration for Language Model (2410.17170) reference crawl. |
 | Actionable Models: Unsupervised Offline Reinforcement Learning of Robotic Skills | ★★☆☆☆ | [2104.07749](https://arxiv.org/abs/2104.07749) | Yevgen Chebotar et al. | 2021-04-15 | 2026-11-24 | We consider the problem of learning useful robotic skills from previously collected offline data without access to manually specified rewards or additional online exploration, a setting that is becoming increasingly important for scaling robot learning by reusing past robotic data. Cited from the V-JEPA 2: Self-Supervised Video Models (2506.09985) reference crawl. |
@@ -792,8 +794,6 @@
 | Described Object Detection: Liberating Object Detection with Flexible Expressions | ★★☆☆☆ | [2307.12813](https://arxiv.org/abs/2307.12813) | Chi Xie et al. | 2023-07-24 | 2026-12-02 | Detecting objects based on language information is a popular task that includes Open-Vocabulary object Detection (OVD) and Referring Expression Comprehension (REC). Cited from the SORCE: Small Object Retrieval in (2505.24441) reference crawl. |
 | Early Neuron Alignment in Two-layer ReLU Networks with Small Initialization | ★★☆☆☆ | [2307.12851](https://arxiv.org/abs/2307.12851) | Han-Cheng Min et al. | 2023-07-24 | 2026-12-02 | This paper studies the problem of training a two-layer ReLU network for binary classification using gradient flow with small initialization. Cited from the Simplicity Bias of Two-Layer Networks (2405.17299) reference crawl. |
 | Guaranteed Approximation Bounds for Mixed-Precision Neural Operators | ★★☆☆☆ | [2307.15034](https://arxiv.org/abs/2307.15034) | Renbo Tu et al. | 2023-07-27 | 2026-11-29 | Neural operators, such as Fourier Neural Operators (FNO), form a principled approach for learning solution operators for PDEs and other mappings between function spaces. Cited from the Mixed-precision numerics in scientific (2412.19322) reference crawl. |
-| Pre-training Vision Transformers with Very Limited Synthesized Images | ★★☆☆☆ | [2307.14710](https://arxiv.org/abs/2307.14710) | Ryo Nakamura et al. | 2023-07-27 | 2026-12-02 | Formula-driven supervised learning (FDSL) is a pre-training method that relies on synthetic images generated from mathematical formulae such as fractals. Cited from the Procedural Core: A Compact Recurrent (2609.37631) reference crawl. |
-| Decoding the Secrets of Machine Learning in Malware Classification: A Deep Dive into Datasets, Feature Extraction, and Model Performance | ★★☆☆☆ | [2307.14657](https://arxiv.org/abs/2307.14657) | Savino Dambra et al. | 2023-07-27 | 2026-12-10 | Many studies have proposed machine-learning (ML) models for malware detection and classification, reporting an almost-perfect performance. Cited from the MalMixer: Few-Shot Malware (2409.13213) reference crawl. |
 
 <!-- slice:footer -->
 
