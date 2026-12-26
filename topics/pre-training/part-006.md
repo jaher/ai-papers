@@ -1,5 +1,5 @@
 <!-- slice:header -->
-# Pre-Training — part 6 of 17
+# Pre-Training — part 6 of 18
 
 [← Index](../pre-training.md) · [← Part 005](part-005.md) · [Part 007 →](part-007.md)
 
