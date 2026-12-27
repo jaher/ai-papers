@@ -8,5 +8,5 @@ This topic is sliced into 2 parts so GitHub can render it (830 papers total). Pa
 
 | Part | Papers | Contents |
 |---|---:|---|
-| [Part 001](recurrent-architectures/part-001.md) | 399 | from “Long Short-Term Memory” |
-| [Part 002](recurrent-architectures/part-002.md) | 431 | from “S4ND: Modeling Images and Videos as Multidimensional Signals Using State Spac…” |
+| [Part 001](recurrent-architectures/part-001.md) | 680 | from “Long Short-Term Memory…” |
+| [Part 002](recurrent-architectures/part-002.md) | 150 | from “From Layers to States: A State Space Model Perspective to Deep Neural Network La…” |
