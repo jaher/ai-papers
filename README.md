@@ -7,7 +7,7 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
 - [Speculative Decoding](topics/speculative-decoding.md) — draft-and-verify decoding, drafter designs (361 papers)
 - [KV-Cache Compression](topics/kv-cache-compression.md) — unified/token-type-aware schemes, low-rank compression, bit-rank allocation (336 papers)
 - [KV-Cache Eviction & Management](topics/kv-cache-eviction.md) — eviction scoring, adaptive budgets, capacity planning (144 papers)
-- [Quantization](topics/quantization.md) — weight/activation/state quantization for inference (1,542 papers)
+- [Quantization](topics/quantization.md) — weight/activation/state quantization for inference (1,544 papers)
 - [Long-Context Memory Compression](topics/long-context-memory-compression.md) — compressing long contexts into memory embeddings (117 papers)
 - [Distributed Inference](topics/distributed-inference.md) — disaggregated serving, phase splitting, model parallelism, AI-HPC cluster design (212 papers)
 - [Serving Engines](topics/serving-engines.md) — vLLM, SGLang, PagedAttention, schedulers (552 papers)
