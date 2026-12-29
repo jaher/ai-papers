@@ -77,7 +77,7 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
   - [Other surveys, benchmarks & evaluation](topics/pre-training/part-013.md#other-surveys-benchmarks--evaluation) (144 papers)
   - [Safety, privacy & robustness](topics/pre-training/part-013.md#safety-privacy--robustness) (646 papers)
   - [Other pre-training papers](topics/pre-training/part-014.md#other-pre-training-papers) (1,046 papers)
-- [Post-Training](topics/post-training.md) — instruction tuning, RLHF/RLAIF, preference optimization, RL methods (10,612 papers)
+- [Post-Training](topics/post-training.md) — instruction tuning, RLHF/RLAIF, preference optimization, RL methods (10,692 papers)
   - [Surveys & overviews](topics/post-training/part-001.md#surveys--overviews) (545 papers)
   - [Policy gradients & actor-critic](topics/post-training/part-001.md#policy-gradients--actor-critic) (315 papers)
   - [Value-based methods & Q-learning](topics/post-training/part-002.md#value-based-methods--q-learning) (206 papers)
@@ -88,7 +88,7 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
   - [Environments, frameworks & benchmarks](topics/post-training/part-003.md#environments-frameworks--benchmarks) (607 papers)
   - [Control, robotics & games](topics/post-training/part-004.md#control-robotics--games) (291 papers)
   - [Multi-agent RL foundations](topics/post-training/part-004.md#multi-agent-rl-foundations) (12 papers)
-  - [RL for LLMs & language models](topics/post-training/part-004.md#rl-for-llms--language-models) (38 papers)
+  - [RL for LLMs & language models](topics/post-training/part-004.md#rl-for-llms--language-models) (119 papers)
   - [Evolutionary & population methods](topics/post-training/part-004.md#evolutionary--population-methods) (9 papers)
   - [Hierarchical, continual & architecture methods](topics/post-training/part-004.md#hierarchical-continual--architecture-methods) (52 papers)
   - [Other RL foundations](topics/post-training/part-005.md#other-rl-foundations) (325 papers)
@@ -270,5 +270,5 @@ Every paper carries an Importance score for a reader working through LLM inferen
 
 ## Stats
 
-- 125,432 papers across 25 topics as of 2026-12-29
-- 8,795 PDFs in papers/
+- 125,512 papers across 25 topics as of 2026-12-29
+- 8,796 PDFs in papers/

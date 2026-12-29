@@ -2,7 +2,7 @@
 
 Everything after pre-training: instruction tuning, RLHF/RLAIF, preference optimization, and RL training methods that turn base models into assistants and reasoners.
 
-This topic is sliced into 16 parts so GitHub can render it (10,612 papers total). Parts are in reading order; add new rows to the part holding the target section, then run `python3 tools/slice_topics.py` to re-balance.
+This topic is sliced into 16 parts so GitHub can render it (10,692 papers total). Parts are in reading order; add new rows to the part holding the target section, then run `python3 tools/slice_topics.py` to re-balance.
 
 ## Contents
 
@@ -12,9 +12,9 @@ This topic is sliced into 16 parts so GitHub can render it (10,612 papers total)
 | [Part 002](post-training/part-002.md) | 598 | Policy gradients & actor-critic; Value-based methods & Q-learning; Meta-learning & learning to learn |
 | [Part 003](post-training/part-003.md) | 682 | Offline RL; Exploration & intrinsic motivation; Theory, convergence & optimization |
 | [Part 004](post-training/part-004.md) | 607 | Environments, frameworks & benchmarks |
-| [Part 005](post-training/part-005.md) | 727 | Control, robotics & games; Multi-agent RL foundations; RL for LLMs & language models; Evolutionary & population methods; +2 more sections |
-| [Part 006](post-training/part-006.md) | 738 | RLHF, alignment & steering |
-| [Part 007](post-training/part-007.md) | 431 | Preference optimization |
+| [Part 005](post-training/part-005.md) | 482 | Control, robotics & games; Multi-agent RL foundations; RL for LLMs & language models; Evolutionary & population methods; +1 more sections |
+| [Part 006](post-training/part-006.md) | 763 | Other RL foundations; RLHF, alignment & steering |
+| [Part 007](post-training/part-007.md) | 731 | Preference optimization |
 | [Part 008](post-training/part-008.md) | 755 | Test-time compute & scaling |
 | [Part 009](post-training/part-009.md) | 737 | RL algorithms for reasoning; Chain-of-thought & long-CoT reasoning; Math & code reasoning |
 | [Part 010](post-training/part-010.md) | 771 | Multimodal reasoning; Curriculum & data-efficient RL; Evaluation, reproducibility & analysis of reasoning; Other reasoning & test-time papers; +1 more sections |

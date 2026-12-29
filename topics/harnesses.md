@@ -10,8 +10,8 @@ This topic is sliced into 25 parts so GitHub can render it (16,043 papers total)
 |---|---:|---|
 | [Part 001](harnesses/part-001.md) | 713 | Surveys & overviews; Software engineering & coding benchmarks; Web, GUI & mobile benchmarks |
 | [Part 002](harnesses/part-002.md) | 564 | Multi-agent benchmarks; Safety, security & trust benchmarks; Scientific & research benchmarks; Long-horizon & memory benchmarks |
-| [Part 003](harnesses/part-003.md) | 754 | General agent benchmarks |
-| [Part 004](harnesses/part-004.md) | 713 | Evaluation methods & analysis; Other benchmarks & environments |
+| [Part 003](harnesses/part-003.md) | 755 | General agent benchmarks |
+| [Part 004](harnesses/part-004.md) | 712 | Evaluation methods & analysis; Other benchmarks & environments |
 | [Part 005](harnesses/part-005.md) | 632 | Multi-agent systems & orchestration |
 | [Part 006](harnesses/part-006.md) | 614 | Frameworks & platforms |
 | [Part 007](harnesses/part-007.md) | 613 | Prompt & workflow optimization; Security, attacks & defenses; Tools, MCP & protocols; Data, research & science agents |
