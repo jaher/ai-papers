@@ -2,13 +2,13 @@
 
 Foundational papers the inference literature builds on: transformer architecture, the efficient-attention lineage, and surveys. Pre-training and post-training papers live in their own topics.
 
-This topic is sliced into 102 parts so GitHub can render it (75,515 papers total). Parts are in reading order; add new rows to the part holding the target section, then run `python3 tools/slice_topics.py` to re-balance.
+This topic is sliced into 103 parts so GitHub can render it (76,438 papers total). Parts are in reading order; add new rows to the part holding the target section, then run `python3 tools/slice_topics.py` to re-balance.
 
 ## Contents
 
 | Part | Papers | Contents |
 |---|---:|---|
-| [Part 001](foundational/part-001.md) | 786 | from “On Computable Numbers, with an Application to the Entscheidungsproblem…” |
+| [Part 001](foundational/part-001.md) | 794 | from “On Computable Numbers, with an Application to the Entscheidungsproblem…” |
 | [Part 002](foundational/part-002.md) | 674 | from “Safe Self-Refinement for Transformer-based Domain Adaptation…” |
 | [Part 003](foundational/part-003.md) | 497 | from “The Kesten-Stigum Reconstruction Bound Is Tight for Roughly Symmetric Binary Cha…” |
 | [Part 004](foundational/part-004.md) | 490 | from “Efficient Distance Metric Learning by Adaptive Sampling and Mini-Batch Stochasti…” |
@@ -109,4 +109,5 @@ This topic is sliced into 102 parts so GitHub can render it (75,515 papers total
 | [Part 099](foundational/part-099.md) | 763 | from “Kernel ridge regression under power-law data: spectrum and generalization…” |
 | [Part 100](foundational/part-100.md) | 762 | from “Deep Whole-body Parkour…” |
 | [Part 101](foundational/part-101.md) | 766 | from “Subliminal Steering: Stronger Encoding of Hidden Signals…” |
-| [Part 102](foundational/part-102.md) | 202 | from “LSTM: A Search Space Odyssey…” |
+| [Part 102](foundational/part-102.md) | 652 | from “LSTM: A Search Space Odyssey…” |
+| [Part 103](foundational/part-103.md) | 465 | from “Multilevel and Multi-index Monte Carlo methods for the McKean-Vlasov e…” |
