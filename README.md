@@ -77,7 +77,7 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
   - [Other surveys, benchmarks & evaluation](topics/pre-training/part-013.md#other-surveys-benchmarks--evaluation) (144 papers)
   - [Safety, privacy & robustness](topics/pre-training/part-013.md#safety-privacy--robustness) (646 papers)
   - [Other pre-training papers](topics/pre-training/part-014.md#other-pre-training-papers) (1,046 papers)
-- [Post-Training](topics/post-training.md) — instruction tuning, RLHF/RLAIF, preference optimization, RL methods (10,692 papers)
+- [Post-Training](topics/post-training.md) — instruction tuning, RLHF/RLAIF, preference optimization, RL methods (11,057 papers)
   - [Surveys & overviews](topics/post-training/part-001.md#surveys--overviews) (545 papers)
   - [Policy gradients & actor-critic](topics/post-training/part-001.md#policy-gradients--actor-critic) (315 papers)
   - [Value-based methods & Q-learning](topics/post-training/part-002.md#value-based-methods--q-learning) (206 papers)
@@ -141,7 +141,7 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
   - [RL in environments & tasks](topics/post-training/part-013.md#rl-in-environments--tasks) (55 papers)
   - [Reward & feedback](topics/post-training/part-013.md#reward--feedback) (43 papers)
   - [Policy, value & Q methods](topics/post-training/part-013.md#policy-value--q-methods) (43 papers)
-  - [Continual & lifelong RL](topics/post-training/part-013.md#continual--lifelong-rl) (12 papers)
+  - [Continual & lifelong RL](topics/post-training/part-014.md#continual--lifelong-rl) (377 papers)
   - [Agent reinforcement learning](topics/post-training/part-013.md#agent-reinforcement-learning) (43 papers)
   - [Deep RL methods](topics/post-training/part-013.md#deep-rl-methods) (24 papers)
   - [Model-free & online RL](topics/post-training/part-013.md#model-free--online-rl) (14 papers)
@@ -270,5 +270,5 @@ Every paper carries an Importance score for a reader working through LLM inferen
 
 ## Stats
 
-- 125,633 papers across 25 topics as of 2026-12-29
-- 8,797 PDFs in papers/
+- 125,998 papers across 25 topics as of 2026-12-29
+- 8,798 PDFs in papers/

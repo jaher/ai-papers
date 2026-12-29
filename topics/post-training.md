@@ -2,7 +2,7 @@
 
 Everything after pre-training: instruction tuning, RLHF/RLAIF, preference optimization, and RL training methods that turn base models into assistants and reasoners.
 
-This topic is sliced into 16 parts so GitHub can render it (10,692 papers total). Parts are in reading order; add new rows to the part holding the target section, then run `python3 tools/slice_topics.py` to re-balance.
+This topic is sliced into 17 parts so GitHub can render it (11,057 papers total). Parts are in reading order; add new rows to the part holding the target section, then run `python3 tools/slice_topics.py` to re-balance.
 
 ## Contents
 
@@ -21,6 +21,7 @@ This topic is sliced into 16 parts so GitHub can render it (10,692 papers total)
 | [Part 011](post-training/part-011.md) | 740 | Reward modeling; Reward-guided preference optimization; RLHF & alignment; Verification & verifiers; +8 more sections |
 | [Part 012](post-training/part-012.md) | 686 | Other reward models & verifiers; Instruction tuning, SFT & distillation; Safe reinforcement learning; Autonomous driving; +1 more sections |
 | [Part 013](post-training/part-013.md) | 741 | Deep reinforcement learning; Policy optimization & gradients; Exploration & intrinsic motivation for agents; Manipulation & robotics; +11 more sections |
-| [Part 014](post-training/part-014.md) | 655 | RL theory & foundations; LLM agents & language RL; RL algorithms & methods; RL in environments & tasks; +7 more sections |
-| [Part 015](post-training/part-015.md) | 782 | Other RL for agents; Evaluation & benchmarks |
-| [Part 016](post-training/part-016.md) | 417 | Multimodal models |
+| [Part 014](post-training/part-014.md) | 730 | RL theory & foundations; LLM agents & language RL; RL algorithms & methods; RL in environments & tasks; +3 more sections |
+| [Part 015](post-training/part-015.md) | 548 | Agent reinforcement learning; Deep RL methods; Model-free & online RL; General reinforcement learning; +1 more sections |
+| [Part 016](post-training/part-016.md) | 782 | Evaluation & benchmarks |
+| [Part 017](post-training/part-017.md) | 159 | Multimodal models |
