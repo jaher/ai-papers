@@ -2,7 +2,7 @@
 
 Agent harnesses and orchestration runtimes: tool-use loops, model–tool boundary controllers, decision/context reuse, harness self-improvement, and the token/cost efficiency of agent scaffolding.
 
-This topic is sliced into 25 parts so GitHub can render it (16,043 papers total). Parts are in reading order; add new rows to the part holding the target section, then run `python3 tools/slice_topics.py` to re-balance.
+This topic is sliced into 25 parts so GitHub can render it (16,042 papers total). Parts are in reading order; add new rows to the part holding the target section, then run `python3 tools/slice_topics.py` to re-balance.
 
 ## Contents
 
@@ -25,7 +25,7 @@ This topic is sliced into 25 parts so GitHub can render it (16,043 papers total)
 | [Part 015](harnesses/part-015.md) | 594 | Reinforcement learning for agents |
 | [Part 016](harnesses/part-016.md) | 728 | Planning & search |
 | [Part 017](harnesses/part-017.md) | 774 | Reasoning agents |
-| [Part 018](harnesses/part-018.md) | 661 | Skills, continual & lifelong learning |
+| [Part 018](harnesses/part-018.md) | 660 | Skills, continual & lifelong learning |
 | [Part 019](harnesses/part-019.md) | 527 | Scientific discovery & research agents |
 | [Part 020](harnesses/part-020.md) | 509 | Harness design & optimization |
 | [Part 021](harnesses/part-021.md) | 482 | from “Learning STRIPS Action Models with Classical Planning…” |
