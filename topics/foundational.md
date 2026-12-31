@@ -8,7 +8,7 @@ This topic is sliced into 103 parts so GitHub can render it (76,438 papers total
 
 | Part | Papers | Contents |
 |---|---:|---|
-| [Part 001](foundational/part-001.md) | 794 | from “On Computable Numbers, with an Application to the Entscheidungsproblem…” |
+| [Part 001](foundational/part-001.md) | 795 | from “On Computable Numbers, with an Application to the Entscheidungsproblem…” |
 | [Part 002](foundational/part-002.md) | 674 | from “Safe Self-Refinement for Transformer-based Domain Adaptation…” |
 | [Part 003](foundational/part-003.md) | 497 | from “The Kesten-Stigum Reconstruction Bound Is Tight for Roughly Symmetric Binary Cha…” |
 | [Part 004](foundational/part-004.md) | 490 | from “Efficient Distance Metric Learning by Adaptive Sampling and Mini-Batch Stochasti…” |
@@ -91,7 +91,7 @@ This topic is sliced into 103 parts so GitHub can render it (76,438 papers total
 | [Part 081](foundational/part-081.md) | 781 | from “SPAE: Semantic Pyramid AutoEncoder for Multimodal Generation with Frozen LLMs…” |
 | [Part 082](foundational/part-082.md) | 790 | from “Multi-Scale Temporal Transformer For Speech Emotion Recognition…” |
 | [Part 083](foundational/part-083.md) | 781 | from “VAL: Interactive Task Learning with GPT Dialog Parsing…” |
-| [Part 084](foundational/part-084.md) | 783 | from “CML-MOTS: Collaborative Multi-task Learning for Multi-Object Tracking and Segmen…” |
+| [Part 084](foundational/part-084.md) | 782 | from “CML-MOTS: Collaborative Multi-task Learning for Multi-Object Tracking and Segmen…” |
 | [Part 085](foundational/part-085.md) | 784 | from “A Block Metropolis-Hastings Sampler for Controllable Energy-based Text Generatio…” |
 | [Part 086](foundational/part-086.md) | 779 | from “Reducing Selection Bias in Large Language Models…” |
 | [Part 087](foundational/part-087.md) | 776 | from “Learning with Language-Guided State Abstractions…” |
