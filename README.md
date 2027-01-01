@@ -77,7 +77,7 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
   - [Other surveys, benchmarks & evaluation](topics/pre-training/part-013.md#other-surveys-benchmarks--evaluation) (144 papers)
   - [Safety, privacy & robustness](topics/pre-training/part-013.md#safety-privacy--robustness) (646 papers)
   - [Other pre-training papers](topics/pre-training/part-014.md#other-pre-training-papers) (1,046 papers)
-- [Post-Training](topics/post-training.md) — instruction tuning, RLHF/RLAIF, preference optimization, RL methods (11,059 papers)
+- [Post-Training](topics/post-training.md) — instruction tuning, RLHF/RLAIF, preference optimization, RL methods (11,089 papers)
   - [Surveys & overviews](topics/post-training/part-001.md#surveys--overviews) (545 papers)
   - [Policy gradients & actor-critic](topics/post-training/part-001.md#policy-gradients--actor-critic) (315 papers)
   - [Value-based methods & Q-learning](topics/post-training/part-002.md#value-based-methods--q-learning) (206 papers)
@@ -96,7 +96,7 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
   - [Preference optimization](topics/post-training/part-006.md#preference-optimization) (431 papers)
   - [Test-time compute & scaling](topics/post-training/part-007.md#test-time-compute--scaling) (785 papers)
   - [RL algorithms for reasoning](topics/post-training/part-008.md#rl-algorithms-for-reasoning) (494 papers)
-  - [Chain-of-thought & long-CoT reasoning](topics/post-training/part-008.md#chain-of-thought--long-cot-reasoning) (157 papers)
+  - [Chain-of-thought & long-CoT reasoning](topics/post-training/part-008.md#chain-of-thought--long-cot-reasoning) (187 papers)
   - [Math & code reasoning](topics/post-training/part-008.md#math--code-reasoning) (56 papers)
   - [Multimodal reasoning](topics/post-training/part-008.md#multimodal-reasoning) (42 papers)
   - [Curriculum & data-efficient RL](topics/post-training/part-009.md#curriculum--data-efficient-rl) (190 papers)
@@ -270,5 +270,5 @@ Every paper carries an Importance score for a reader working through LLM inferen
 
 ## Stats
 
-- 127,117 papers across 25 topics as of 2027-01-01
-- 8,827 PDFs in papers/
+- 127,147 papers across 25 topics as of 2027-01-01
+- 8,828 PDFs in papers/
