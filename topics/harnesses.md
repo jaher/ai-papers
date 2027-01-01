@@ -2,7 +2,7 @@
 
 Agent harnesses and orchestration runtimes: tool-use loops, model–tool boundary controllers, decision/context reuse, harness self-improvement, and the token/cost efficiency of agent scaffolding.
 
-This topic is sliced into 25 parts so GitHub can render it (16,042 papers total). Parts are in reading order; add new rows to the part holding the target section, then run `python3 tools/slice_topics.py` to re-balance.
+This topic is sliced into 25 parts so GitHub can render it (16,046 papers total). Parts are in reading order; add new rows to the part holding the target section, then run `python3 tools/slice_topics.py` to re-balance.
 
 ## Contents
 
@@ -27,9 +27,9 @@ This topic is sliced into 25 parts so GitHub can render it (16,042 papers total)
 | [Part 017](harnesses/part-017.md) | 774 | Reasoning agents |
 | [Part 018](harnesses/part-018.md) | 660 | Skills, continual & lifelong learning |
 | [Part 019](harnesses/part-019.md) | 527 | Scientific discovery & research agents |
-| [Part 020](harnesses/part-020.md) | 509 | Harness design & optimization |
-| [Part 021](harnesses/part-021.md) | 482 | from “Learning STRIPS Action Models with Classical Planning…” |
-| [Part 022](harnesses/part-022.md) | 486 | Agent memory & context; Other planning & reasoning papers; Long-term & episodic memory; Context engineering & memory management |
+| [Part 020](harnesses/part-020.md) | 510 | Harness design & optimization |
+| [Part 021](harnesses/part-021.md) | 482 | from “A First Look at Emoji Usage on GitHub: An Empirical Study…” |
+| [Part 022](harnesses/part-022.md) | 489 | Agent memory & context; Other planning & reasoning papers; Long-term & episodic memory; Context engineering & memory management |
 | [Part 023](harnesses/part-023.md) | 721 | Retrieval & RAG; Skills & procedural memory; Knowledge graphs & grounding; Personalized & conversational memory; +4 more sections |
 | [Part 024](harnesses/part-024.md) | 695 | Tool use & function calling; Coding agents; GUI agents; Web agents; +2 more sections |
 | [Part 025](harnesses/part-025.md) | 644 | Embodied navigation; Embodied manipulation; Embodied reasoning; GUI grounding; +7 more sections |

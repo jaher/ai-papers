@@ -149,7 +149,7 @@ A living collection of AI research papers, organized by topic: inference, pre-tr
   - [Other RL for agents](topics/post-training/part-014.md#other-rl-for-agents) (258 papers)
   - [Evaluation & benchmarks](topics/post-training/part-014.md#evaluation--benchmarks) (855 papers)
   - [Multimodal models](topics/post-training/part-015.md#multimodal-models) (86 papers)
-- [Harnesses](topics/harnesses.md) — agent harnesses and orchestration runtimes, tool-use loops, decision/context reuse, harness self-improvement, token/cost efficiency of agent scaffolding (16,042 papers)
+- [Harnesses](topics/harnesses.md) — agent harnesses and orchestration runtimes, tool-use loops, decision/context reuse, harness self-improvement, token/cost efficiency of agent scaffolding (16,046 papers)
   - [Surveys & overviews](topics/harnesses/part-001.md#surveys--overviews) (482 papers)
   - [Software engineering & coding benchmarks](topics/harnesses/part-001.md#software-engineering--coding-benchmarks) (118 papers)
   - [Web, GUI & mobile benchmarks](topics/harnesses/part-001.md#web-gui--mobile-benchmarks) (113 papers)
@@ -270,5 +270,5 @@ Every paper carries an Importance score for a reader working through LLM inferen
 
 ## Stats
 
-- 127,113 papers across 25 topics as of 2027-01-01
-- 8,826 PDFs in papers/
+- 127,117 papers across 25 topics as of 2027-01-01
+- 8,827 PDFs in papers/
