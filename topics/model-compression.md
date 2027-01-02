@@ -9,7 +9,7 @@ This topic is sliced into 7 parts so GitHub can render it (4,655 papers total). 
 | Part | Papers | Contents |
 |---|---:|---|
 | [Part 001](model-compression/part-001.md) | 781 | from “Distilling the Knowledge in a Neural Network…” |
-| [Part 002](model-compression/part-002.md) | 768 | from “Learning When to Think: Shaping Adaptive Reasoning in R1-Style Models via Multi-…” |
+| [Part 002](model-compression/part-002.md) | 768 | from “CRISP: Clustering Multi-Vector Representations for Denoising and Pruning…” |
 | [Part 003](model-compression/part-003.md) | 771 | from “Distilled Wasserstein Learning for Word Embedding and Topic Modeling…” |
 | [Part 004](model-compression/part-004.md) | 768 | from “Symbolic Knowledge Distillation: from General Language Models to Commonsense Mod…” |
 | [Part 005](model-compression/part-005.md) | 777 | from “Bespoke Solvers for Generative Flow Models…” |
